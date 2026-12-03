@@ -939,10 +939,10 @@
     }
   ],
   "image": "minecraft-server-neoforge",
-  "inputs_hash": "sha256:842210b8cfde109fe494dc55a144effb11b6bd1386f096c9f451478446d59bd3",
+  "inputs_hash": "sha256:033ff94b776c3b788adbf3499cf24e81b8f165f630fa678eeb5ec954d46ead83",
   "minecraft_version": "26.1.2",
   "runtime": {
-    "base_digest": "sha256:4ed132f6832e9804b123e89a849a7b4502756ae64a4ee08ebab939d9d5d0a9fa",
+    "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
     "base_image": "eclipse-temurin:25-jre",
     "java_major": 25
   },
