@@ -925,10 +925,10 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:6edb22021d79320229db0cad900480f98703d5b94672ffed6a0f9484b1fa1c76",
+  "inputs_hash": "sha256:e46c9a7bd5e0018d9b68e9754627a27ab1680df94b853ff1ba046585dcaa4835",
   "minecraft_version": "26.3",
   "runtime": {
-    "base_digest": "sha256:4ed132f6832e9804b123e89a849a7b4502756ae64a4ee08ebab939d9d5d0a9fa",
+    "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
     "base_image": "eclipse-temurin:25-jre",
     "java_major": 25
   },
