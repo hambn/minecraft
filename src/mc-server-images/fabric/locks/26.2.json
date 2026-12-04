@@ -250,10 +250,10 @@
     },
     {
       "artifact": {
-        "filename": "fabric-api-0.161.0+26.2.jar",
-        "sha512": "2502fa5ade78e9a120b3747bc1a9a2167d6671743bea45bf115d3174c94121aeda87c549446d1a604a9c11fb828de17a551e3514ce42f3e93069dd14bdaee55b",
-        "size": 2566123,
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/ewUK83HI/fabric-api-0.161.0%2B26.2.jar"
+        "filename": "fabric-api-0.161.1+26.2.jar",
+        "sha512": "621b358bee5b9ffd09d70f8a540d78a2383bd3accff0345b1adb9596ea6364fd55aa420ee7624375b2904423e0bcca71c7e5f5776c29fcc1bf8a7a0495b55444",
+        "size": 2574576,
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/cSTVVyPF/fabric-api-0.161.1%2B26.2.jar"
       },
       "build": null,
       "closure": [
@@ -267,7 +267,7 @@
         "file_id": null,
         "project_id": "P7dR8mSH",
         "slug": "fabric-api",
-        "version_id": "ewUK83HI"
+        "version_id": "cSTVVyPF"
       },
       "local": null,
       "metadata": {
@@ -280,7 +280,7 @@
         "license": "Apache-2.0",
         "missing": [],
         "name": "Fabric API",
-        "version": "0.161.0+26.2"
+        "version": "0.161.1+26.2"
       },
       "reason": null,
       "selectable": true,
@@ -931,7 +931,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:00bddafd5de26be8ab04320ca5179797c7e81f1b762ceb66c511352bd8fe4cba",
+  "inputs_hash": "sha256:064f615bc50fa94e97b82dce0ec7cac589007a608dfc7994738e4483fb778720",
   "minecraft_version": "26.2",
   "runtime": {
     "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
