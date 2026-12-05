@@ -463,10 +463,10 @@
     },
     {
       "artifact": {
-        "filename": "lithostitched-2.0.6-neoforge-26.3.jar",
-        "sha512": "0d085656fae32b09c2ef338f351eff3819349e7ad8ff895d34e9f763619fee7ca2bcb99d5443dc077db014088873dbdb661edeee45d8b0034ef39e86a877972c",
-        "size": 1002707,
-        "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/sQznZoKs/lithostitched-2.0.6-neoforge-26.3.jar"
+        "filename": "lithostitched-2.0.8-neoforge-26.3.jar",
+        "sha512": "87e1b7b26a31b0b1829cc00755b3edca6535510882284ff207e9d72e0e15d38c7e7a3a9516468a47f795971773ac12094ec121bdda49ba5e551f769564e17166",
+        "size": 1061719,
+        "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/Cuk0SODU/lithostitched-2.0.8-neoforge-26.3.jar"
       },
       "build": null,
       "closure": [
@@ -480,7 +480,7 @@
         "file_id": null,
         "project_id": "XaDC71GB",
         "slug": "lithostitched",
-        "version_id": "sQznZoKs"
+        "version_id": "Cuk0SODU"
       },
       "local": null,
       "metadata": {
@@ -492,7 +492,7 @@
         "license": "MIT",
         "missing": [],
         "name": "Lithostitched",
-        "version": "2.0.6-neoforge-26.3"
+        "version": "2.0.8-neoforge-26.3"
       },
       "reason": null,
       "selectable": true,
@@ -919,7 +919,7 @@
     }
   ],
   "image": "minecraft-server-neoforge",
-  "inputs_hash": "sha256:f08b29293bf8837b13c15ab20443e49fd15e51007aef02f2403d42f3101005f6",
+  "inputs_hash": "sha256:ad1c9292b3cdec88d7c34c20eb437fe97b5e350d0ab3455ff5847d3adc2621f7",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
