@@ -576,10 +576,10 @@
     },
     {
       "artifact": {
-        "filename": "lithostitched-2.0.6-fabric-26.3.jar",
-        "sha512": "d7ffe9bb3ea653ae70317f8621c546e3331369c0dd3cd6cadb374cc71283ca1fae1e7de7d2d16eb5724e96f7159c8b043e15a618f32dad88c8e70a7d8d1db4ee",
-        "size": 997092,
-        "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/pZgI6b2t/lithostitched-2.0.6-fabric-26.3.jar"
+        "filename": "lithostitched-2.0.8-fabric-26.3.jar",
+        "sha512": "2d0f5e68dd7534353fcd94e0b22237d05d7a175a19484fc5f836709ac7144c9e6d3748c0d4d425d59d3cee96f52d1abfa31d9b9974543523f7695f70957ff612",
+        "size": 1056586,
+        "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/bP80o08Y/lithostitched-2.0.8-fabric-26.3.jar"
       },
       "build": null,
       "closure": [
@@ -599,7 +599,7 @@
         "file_id": null,
         "project_id": "XaDC71GB",
         "slug": "lithostitched",
-        "version_id": "pZgI6b2t"
+        "version_id": "bP80o08Y"
       },
       "local": null,
       "metadata": {
@@ -611,7 +611,7 @@
         "license": "MIT",
         "missing": [],
         "name": "Lithostitched",
-        "version": "2.0.6-fabric-26.3"
+        "version": "2.0.8-fabric-26.3"
       },
       "reason": null,
       "selectable": true,
@@ -925,7 +925,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:e46c9a7bd5e0018d9b68e9754627a27ab1680df94b853ff1ba046585dcaa4835",
+  "inputs_hash": "sha256:b35a7cfabe005ad70b71cb5050b4063463ba5cf8149ce4b43d4f8828daa23475",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
