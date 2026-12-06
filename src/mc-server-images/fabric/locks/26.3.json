@@ -531,10 +531,10 @@
     },
     {
       "artifact": {
-        "filename": "lithium-fabric-0.26.4+mc26.3.jar",
-        "sha512": "033f85813b0bcafe848a55dd741b9b1a30685dcdf774a922507bf63716b16bfd0fc12856ffc4ca3c76a36f6dc73310a7dfdc4b6dc9e35c21a4482627b1d30b85",
-        "size": 921530,
-        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Lal8mJGR/lithium-fabric-0.26.4%2Bmc26.3.jar"
+        "filename": "lithium-fabric-0.26.5+mc26.3.jar",
+        "sha512": "291b058673d634dca6cc64c1342923e75dfe9764e51ce82b778563f80627cf750510c2834cfa0480cfbb7d5b5b409627c27cc3113963955138caedb2e305d80f",
+        "size": 924082,
+        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/rdd6X1L9/lithium-fabric-0.26.5%2Bmc26.3.jar"
       },
       "build": null,
       "closure": [
@@ -548,7 +548,7 @@
         "file_id": null,
         "project_id": "gvQqBUqZ",
         "slug": "lithium",
-        "version_id": "Lal8mJGR"
+        "version_id": "rdd6X1L9"
       },
       "local": null,
       "metadata": {
@@ -561,7 +561,7 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Lithium",
-        "version": "mc26.3-0.26.4-fabric"
+        "version": "mc26.3-0.26.5-fabric"
       },
       "reason": null,
       "selectable": true,
@@ -925,7 +925,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:13f6cd103f5926f464d38a7ae739acc7483295cea991d972f989cce73c8d4d1f",
+  "inputs_hash": "sha256:01869269cb04a4cfde299364b972feb08376fbb9648108bc2ddf57e6fe020aa5",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
