@@ -2,7 +2,7 @@
   "schema": 1,
   "server": "neoforge",
   "image": "ghcr.io/hambn/minecraft-server-neoforge",
-  "updated_at": "2026-12-06T07:47:57Z",
+  "updated_at": "2026-12-06T20:42:15Z",
   "window": [
     "26.3",
     "26.2",
@@ -14,8 +14,8 @@
   "targets": {
     "26.3": {
       "state": "published",
-      "digest": "sha256:9e548286ec4ed0f45b0a9962e317628095271441b03086358d32a4e7521e4491",
-      "published_at": "2026-12-06T07:47:57Z",
+      "digest": "sha256:bab3b603536a753772883bbc023200a16ddf78c193f82641f55788c4139c07e6",
+      "published_at": "2026-12-06T20:42:15Z",
       "lock": "26.3.json"
     },
     "26.2": {

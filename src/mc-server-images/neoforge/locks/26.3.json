@@ -418,10 +418,10 @@
     },
     {
       "artifact": {
-        "filename": "lithium-neoforge-0.26.4+mc26.3.jar",
-        "sha512": "e79dc1c2ab30b968aaad323a92c93151759c5dcb4c78da57c1abf967245980a5885e8d3b8500e8403ad066a560892571044525a0d701b4b71f8586b3df9a9d6f",
-        "size": 910143,
-        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/KDYrDhS5/lithium-neoforge-0.26.4%2Bmc26.3.jar"
+        "filename": "lithium-neoforge-0.26.5+mc26.3.jar",
+        "sha512": "6b657a57892204ad66c5e4be785abb91cc50b74cb7e2ae573abb3757507811d6859556e4cc9b7c08938edd667f1c80300bf5e5c573b8239058185c4b040c74fc",
+        "size": 912753,
+        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/yFgsHdZQ/lithium-neoforge-0.26.5%2Bmc26.3.jar"
       },
       "build": null,
       "closure": [
@@ -435,7 +435,7 @@
         "file_id": null,
         "project_id": "gvQqBUqZ",
         "slug": "lithium",
-        "version_id": "KDYrDhS5"
+        "version_id": "yFgsHdZQ"
       },
       "local": null,
       "metadata": {
@@ -448,7 +448,7 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Lithium",
-        "version": "mc26.3-0.26.4-neoforge"
+        "version": "mc26.3-0.26.5-neoforge"
       },
       "reason": null,
       "selectable": true,
@@ -919,7 +919,7 @@
     }
   ],
   "image": "minecraft-server-neoforge",
-  "inputs_hash": "sha256:0280d3183e382f1b7f57cae06af842e1a54aa6cced3ba2f8e5dcced69fbb314d",
+  "inputs_hash": "sha256:ce71bc7790eb2fa4b75da290fbc28c2a009f444b93fd2c62971c4ab3f7dc0682",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
