@@ -330,10 +330,10 @@
     },
     {
       "artifact": {
-        "filename": "jei-26.1.2-neoforge-29.47.0.110.jar",
-        "sha512": "487461d71820e3b31086d8b334b38b6ad6895c49d85e554b4083b60e0c2b185ed09a345b9aa9a96c0dd240be8cb6d890e08724a954ac9e6a69875a928ecbe27c",
-        "size": 2387371,
-        "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/7qmEzno8/jei-26.1.2-neoforge-29.47.0.110.jar"
+        "filename": "jei-26.1.2-neoforge-29.54.0.123.jar",
+        "sha512": "9ce3a996bbf87d167a3d718dd45eef6ba17bbb632a4cfad158c73877c87e93e78bd3bc94e632d259dfe158714c3ec181482f9b91f98a6e79f2c048fade1cdea8",
+        "size": 7102428,
+        "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/dptdI3yM/jei-26.1.2-neoforge-29.54.0.123.jar"
       },
       "build": null,
       "closure": [
@@ -353,7 +353,7 @@
         "file_id": null,
         "project_id": "u6dRKJwZ",
         "slug": "jei",
-        "version_id": "7qmEzno8"
+        "version_id": "dptdI3yM"
       },
       "local": null,
       "metadata": {
@@ -365,7 +365,7 @@
         "license": "MIT",
         "missing": [],
         "name": "Just Enough Items (JEI)",
-        "version": "29.47.0.110"
+        "version": "29.54.0.123"
       },
       "reason": "dependency mezzconfig is unavailable: no stable neoforge release found for Minecraft 26.1.2 or any other version",
       "selectable": false,
@@ -939,7 +939,7 @@
     }
   ],
   "image": "minecraft-server-neoforge",
-  "inputs_hash": "sha256:033ff94b776c3b788adbf3499cf24e81b8f165f630fa678eeb5ec954d46ead83",
+  "inputs_hash": "sha256:9b7ffff8b07622aadcd4eec0c980c0fbad040385932cf77b1d20feabfc1364e6",
   "minecraft_version": "26.1.2",
   "runtime": {
     "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
