@@ -2,16 +2,22 @@
   "schema": 1,
   "server": "paper",
   "image": "ghcr.io/hambn/minecraft-server-paper",
-  "updated_at": "2026-12-03T08:01:35Z",
+  "updated_at": "2026-12-08T18:55:38Z",
   "window": [
     "26.3",
     "26.2",
     "26.1.2"
   ],
-  "upcoming": [],
+  "upcoming": [
+    "26.4"
+  ],
   "latest": "26.3",
   "latest_outside_window": false,
   "targets": {
+    "26.4": {
+      "state": "pending",
+      "reason": "No STABLE Paper build for Minecraft 26.4 yet"
+    },
     "26.3": {
       "state": "published",
       "digest": "sha256:fc88471b346cbf6dbd9820a35356ace1ebc680511dcea036e26824dcf04e91ea",
