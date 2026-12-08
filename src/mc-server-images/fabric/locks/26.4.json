@@ -34,7 +34,7 @@
         "name": "Concurrent Chunk Management Engine (Fabric)",
         "version": "0.3.6.0.0"
       },
-      "reason": "supports Minecraft 1.21.11 (fabric); this image is Minecraft 26.1.2 (fabric 0.20.1)",
+      "reason": "supports Minecraft 1.21.11 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
       "selectable": false,
       "source": "modrinth",
       "status": "unsupported_fallback",
@@ -84,10 +84,10 @@
         "name": "Chunky",
         "version": "1.5.66"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
@@ -101,10 +101,10 @@
     },
     {
       "artifact": {
-        "filename": "cloth-config-26.1.154.jar",
-        "sha512": "8bfb75f2cac0a9910316c6a368a228c0f8f1261ac6f03dec5fba594e1619ac04334a3df4fb29778d61d0b8290d55949371a523d722b35501bf9a2902956d3b17",
-        "size": 1135373,
-        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/GFM8zh9J/cloth-config-26.1.154.jar"
+        "filename": "cloth-config-fabric-26.3.161.jar",
+        "sha512": "6c258fd152cc37d54d08e39a28bcf1e0bf663079f5c49dcd38d4065d9ec74b902de0c65f2bcea0525ed35e4a25da76b0f4c5e88255799e3abca3426d838f86d5",
+        "size": 1135028,
+        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar"
       },
       "build": null,
       "closure": [
@@ -118,7 +118,7 @@
         "file_id": null,
         "project_id": "9s6osm5g",
         "slug": "cloth-config",
-        "version_id": "GFM8zh9J"
+        "version_id": "x10ElkQ0"
       },
       "local": null,
       "metadata": {
@@ -130,27 +130,25 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Cloth Config API",
-        "version": "26.1.154+fabric"
+        "version": "26.3.161+fabric"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2"
+        "26.3"
       ]
     },
     {
       "artifact": {
-        "filename": "Clumps-fabric-26.1.2-26.1.2.1.jar",
-        "sha512": "369c20d8887c36c9fd4569a7c8dac1ffc51be036bb58763605535034a5aebd9fbb35de43cc0cc8c774d8dd02b2ab1776f90be1657f3796b38107f779edb4a77a",
-        "size": 19956,
-        "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/RXNrUIjA/Clumps-fabric-26.1.2-26.1.2.1.jar"
+        "filename": "Clumps-fabric-26.3-26.3.2.jar",
+        "sha512": "8c166ae97e1999d0f213d0a181d6ef87b99648016c92c9aa1414d2c2e24364b12549569cd7e247a3d675df703ae6a8a88fc175d3f527818c710578408508c8ab",
+        "size": 20154,
+        "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/J4I1wxJZ/Clumps-fabric-26.3-26.3.2.jar"
       },
       "build": null,
       "closure": [
@@ -170,7 +168,7 @@
         "file_id": null,
         "project_id": "Wnxd13zP",
         "slug": "clumps",
-        "version_id": "RXNrUIjA"
+        "version_id": "J4I1wxJZ"
       },
       "local": null,
       "metadata": {
@@ -182,25 +180,25 @@
         "license": "MIT",
         "missing": [],
         "name": "Clumps",
-        "version": "26.1.2.1"
+        "version": "26.3.2"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1.2"
+        "26.3"
       ]
     },
     {
       "artifact": {
-        "filename": "cristellib-fabric-26.1.2-3.1.13.jar",
-        "sha512": "747e346398875fdf4666205eb7735eaff830307c11213901204fbdf7822812491762e1800b3192219ff35036a846a9caaa6675d20f3d763bacbb589b95cfcdaf",
-        "size": 588318,
-        "url": "https://cdn.modrinth.com/data/cl223EMc/versions/JDTs3eQM/cristellib-fabric-26.1.2-3.1.13.jar"
+        "filename": "cristellib-fabric-26.3-3.1.13.jar",
+        "sha512": "96198dfc067ce7003cad9b211286e58e36efcaa29729af3c09c643d3e8bd8a54e5814eb8d88680a38caf9e6328a541151b6c6b1bd9ac117d9c7278d93d6de88c",
+        "size": 588323,
+        "url": "https://cdn.modrinth.com/data/cl223EMc/versions/rWxmPrGC/cristellib-fabric-26.3-3.1.13.jar"
       },
       "build": null,
       "closure": [
@@ -225,7 +223,7 @@
         "file_id": null,
         "project_id": "cl223EMc",
         "slug": "cristel-lib",
-        "version_id": "JDTs3eQM"
+        "version_id": "rWxmPrGC"
       },
       "local": null,
       "metadata": {
@@ -237,27 +235,25 @@
         "license": "CC-BY-NC-ND-4.0",
         "missing": [],
         "name": "Cristel Lib",
-        "version": "fabric-26.1.2-3.1.13"
+        "version": "fabric-26.3-3.1.13"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2"
+        "26.3"
       ]
     },
     {
       "artifact": {
-        "filename": "fabric-api-0.155.4+26.1.2.jar",
-        "sha512": "db6bf7e28e8f1fb26bcd17408f82f747f61556b77a4b2635aa67fb22815523dba1bdfd1e05d8be126c154a4dc3e9988ab56adbdf06481a7d3168289981e3c60b",
-        "size": 2521383,
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/1Tj1Vv5F/fabric-api-0.155.4%2B26.1.2.jar"
+        "filename": "fabric-api-0.169.2+26.4.jar",
+        "sha512": "50d2cff72a6ddeae4c29bf627a5725b9215325f375af92d5f8ce6e2fe1a19be5f4b446e40fefb0271f48e16faab28b10cb1504e9c8d4dbf46273512089a27035",
+        "size": 1838438,
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6dNjdXKe/fabric-api-0.169.2%2B26.4.jar"
       },
       "build": null,
       "closure": [
@@ -271,7 +267,7 @@
         "file_id": null,
         "project_id": "P7dR8mSH",
         "slug": "fabric-api",
-        "version_id": "1Tj1Vv5F"
+        "version_id": "6dNjdXKe"
       },
       "local": null,
       "metadata": {
@@ -284,7 +280,7 @@
         "license": "Apache-2.0",
         "missing": [],
         "name": "Fabric API",
-        "version": "0.155.4+26.1.2"
+        "version": "0.169.2+26.4"
       },
       "reason": null,
       "selectable": true,
@@ -294,9 +290,7 @@
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2"
+        "26.4"
       ]
     },
     {
@@ -332,10 +326,10 @@
         "name": "FerriteCore",
         "version": "9.0.0-fabric"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
@@ -349,10 +343,10 @@
     },
     {
       "artifact": {
-        "filename": "Jade-mc26.1-Fabric-26.1.9.jar",
-        "sha512": "6b38ad22b3888057c619aeb89eaa78ade68c03dbba8d3758c65b32ad34471378cf222dc1b9108c3107d9739eeeb385476e760c14ccd68afde754660f63cedcce",
-        "size": 1022883,
-        "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/fW2xykin/Jade-mc26.1-Fabric-26.1.9.jar"
+        "filename": "Jade-mc26.4-Fabric-26.4.1.jar",
+        "sha512": "e382354d7677493781267f7bfcc79337166c5df4d90ad375a10c27f84aab7af9ce203a12a012c7f18867f1b5b5239bdf7e16a72f3f5cab040b659d1f431904c3",
+        "size": 1098759,
+        "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/b5M4b86v/Jade-mc26.4-Fabric-26.4.1.jar"
       },
       "build": null,
       "closure": [
@@ -372,7 +366,7 @@
         "file_id": null,
         "project_id": "nvQzSEkH",
         "slug": "jade",
-        "version_id": "fW2xykin"
+        "version_id": "b5M4b86v"
       },
       "local": null,
       "metadata": {
@@ -384,7 +378,7 @@
         "license": "CC-BY-NC-SA-4.0",
         "missing": [],
         "name": "Jade 🔍",
-        "version": "26.1.9+fabric"
+        "version": "26.4.1+fabric"
       },
       "reason": null,
       "selectable": true,
@@ -394,17 +388,15 @@
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2"
+        "26.4"
       ]
     },
     {
       "artifact": {
-        "filename": "jei-26.1.2-fabric-29.54.0.123.jar",
-        "sha512": "f6bb33235012e0461748c3af029e97694f271b1773166b15284621151c3e413e730e709d66dcba190b5ae5265cbdbad825563d59ff65793eb5331f77f26fb2fb",
-        "size": 7121566,
-        "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/J55aCpsE/jei-26.1.2-fabric-29.54.0.123.jar"
+        "filename": "jei-26.3-fabric-31.24.0.132.jar",
+        "sha512": "5b23d4d79c29dff1f70bde3d3c71f1adcd9899c7cc5403446ad4af727f17372f3522eb4ee24c475d988a620bd393b8daba32a4d744bcc5522b13be705207f856",
+        "size": 7142239,
+        "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/s5IfQyC6/jei-26.3-fabric-31.24.0.132.jar"
       },
       "build": null,
       "closure": [
@@ -424,7 +416,7 @@
         "file_id": null,
         "project_id": "u6dRKJwZ",
         "slug": "jei",
-        "version_id": "J55aCpsE"
+        "version_id": "s5IfQyC6"
       },
       "local": null,
       "metadata": {
@@ -436,27 +428,25 @@
         "license": "MIT",
         "missing": [],
         "name": "Just Enough Items (JEI)",
-        "version": "29.54.0.123"
+        "version": "31.24.0.132"
       },
-      "reason": "dependency mezzconfig is unavailable: no stable fabric release found for Minecraft 26.1.2 or any other version",
+      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
       "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2"
+        "26.3"
       ]
     },
     {
       "artifact": {
-        "filename": "ketket-graves-2.4.jar",
-        "sha512": "2b479b06771b08e179a7192c814453b582ee8173375361e3a36da778ef6bbdb80de8ea1e87147b0f228f39a730c3283b86eb42a880bfe7d69b1082b2f79a5dfc",
-        "size": 236382,
-        "url": "https://cdn.modrinth.com/data/bYcfmIoG/versions/jHdsuNot/ketket-graves-2.4.jar"
+        "filename": "ketket-graves-2.5.jar",
+        "sha512": "a392fcf6d806c3e327a78a9acd7cd3ac9db12bc04a30e9d8e71ca1dd6d755705f3b6a42e6c36eb8b4f2cbfa7f972e70c676262fd986a5fde967e50405a8ae566",
+        "size": 236112,
+        "url": "https://cdn.modrinth.com/data/bYcfmIoG/versions/O8jufnA9/ketket-graves-2.5.jar"
       },
       "build": null,
       "closure": [
@@ -470,7 +460,7 @@
         "file_id": null,
         "project_id": "bYcfmIoG",
         "slug": "ketket-graves",
-        "version_id": "jHdsuNot"
+        "version_id": "O8jufnA9"
       },
       "local": null,
       "metadata": {
@@ -482,28 +472,25 @@
         "license": "MIT",
         "missing": [],
         "name": "Graves",
-        "version": "2.4+mod"
+        "version": "2.5+mod"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2",
-        "26.2"
+        "26.3"
       ]
     },
     {
       "artifact": {
-        "filename": "krypton-0.3.0.jar",
-        "sha512": "14233210283a76f3cf435a3b8ddbcbd65a858d2b1a10b88ff643c0a01486dfd2bf1843bd3456cd4fb86cbb3b06f2dea0c4e663b1976a48e96de16d3b5a707ec9",
-        "size": 268664,
-        "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/kYAGItyj/krypton-0.3.0.jar"
+        "filename": "krypton-0.3.2.jar",
+        "sha512": "d1d57ebd41395b75b01f130cd9503eb8d208212424a399ff9f367f50be8fbc1c6472442b33c686e777c3148f6a609520e8fb732c755157c358cb207fd4d1123a",
+        "size": 268849,
+        "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/UugdIYJw/krypton-0.3.2.jar"
       },
       "build": null,
       "closure": [
@@ -517,7 +504,7 @@
         "file_id": null,
         "project_id": "fQEb0iXm",
         "slug": "krypton",
-        "version_id": "kYAGItyj"
+        "version_id": "UugdIYJw"
       },
       "local": null,
       "metadata": {
@@ -529,27 +516,25 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Krypton",
-        "version": "0.3.0"
+        "version": "0.3.2"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2"
+        "26.3"
       ]
     },
     {
       "artifact": {
-        "filename": "lithium-fabric-0.24.7+mc26.1.2.jar",
-        "sha512": "37240bdbf93c19fdc6aa632d89223639f0ef9d923ee1793b33d624946b0482cc972834049ed07d71db3494e16c9de68e755937aac7c4ac5d7291bd38c1425899",
-        "size": 912821,
-        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Oqq8TOAV/lithium-fabric-0.24.7%2Bmc26.1.2.jar"
+        "filename": "lithium-fabric-0.27.0+mc26.4.jar",
+        "sha512": "1d0913abd81d71841010208f813e9c641a3072ee85a28f2fedc10138ac83d4a395270b624f7157431d31f73bfe2207c367ac82aa436963a62c0e69ed40ede0d6",
+        "size": 922379,
+        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar"
       },
       "build": null,
       "closure": [
@@ -563,7 +548,7 @@
         "file_id": null,
         "project_id": "gvQqBUqZ",
         "slug": "lithium",
-        "version_id": "Oqq8TOAV"
+        "version_id": "TeGISspc"
       },
       "local": null,
       "metadata": {
@@ -576,7 +561,7 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Lithium",
-        "version": "mc26.1.2-0.24.7-fabric"
+        "version": "mc26.4-0.27.0-fabric"
       },
       "reason": null,
       "selectable": true,
@@ -586,17 +571,15 @@
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2"
+        "26.4"
       ]
     },
     {
       "artifact": {
-        "filename": "lithostitched-1.8.1-fabric-26.1.jar",
-        "sha512": "c4b81e736a04ec403fba46f9953d5d6f64705e49168e47dfa584fac76fca9995fdf58062533e33b5c28c9bcdd49808b40897ea22116a63700937a347e6cee765",
-        "size": 1064954,
-        "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/o908EP07/lithostitched-1.8.1-fabric-26.1.jar"
+        "filename": "lithostitched-2.0.8-fabric-26.4.jar",
+        "sha512": "599b4b25c2704258a5b7bec1bfd7a30db9969586086d027fb85eda48fe7c09a959b50d2062b4f290ae7921f0456fe8fc56173915613fe9682de6369df31dc1d7",
+        "size": 1058603,
+        "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/aoNPsgHK/lithostitched-2.0.8-fabric-26.4.jar"
       },
       "build": null,
       "closure": [
@@ -616,7 +599,7 @@
         "file_id": null,
         "project_id": "XaDC71GB",
         "slug": "lithostitched",
-        "version_id": "o908EP07"
+        "version_id": "aoNPsgHK"
       },
       "local": null,
       "metadata": {
@@ -628,7 +611,7 @@
         "license": "MIT",
         "missing": [],
         "name": "Lithostitched",
-        "version": "1.8.1-fabric-26.1"
+        "version": "2.0.8-fabric-26.4"
       },
       "reason": null,
       "selectable": true,
@@ -638,9 +621,7 @@
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2"
+        "26.4"
       ]
     },
     {
@@ -708,7 +689,7 @@
         "name": "MezzConfig",
         "version": null
       },
-      "reason": "no stable fabric release found for Minecraft 26.1.2 or any other version",
+      "reason": "no stable fabric release found for Minecraft 26.4 or any other version",
       "selectable": false,
       "source": "modrinth",
       "status": "unavailable",
@@ -717,10 +698,10 @@
     },
     {
       "artifact": {
-        "filename": "monsters_in_the_closet_reborn-1.0.3+26.1.x-fabric.jar",
-        "sha512": "99117f88c846d4044f336beccdbe3baddbab3a58339bb9d39125bc9c72ad517793b1b4d1ad7712a7afde780a10bb86b396383d29546c9c0bb9db3ca72d823f94",
-        "size": 14348,
-        "url": "https://cdn.modrinth.com/data/uA5LOlSs/versions/CO8ilXMj/monsters_in_the_closet_reborn-1.0.3%2B26.1.x-fabric.jar"
+        "filename": "monsters_in_the_closet_reborn-1.0.3+26.3-fabric.jar",
+        "sha512": "9102cfd1fc6a32dce6f86946815ff68832de71579e6d774d4e82cca68580dbd3a9273335aaee85ef40e192614afe535381520082cd7161096297f496cc642b59",
+        "size": 12541,
+        "url": "https://cdn.modrinth.com/data/uA5LOlSs/versions/qGV7PEXO/monsters_in_the_closet_reborn-1.0.3%2B26.3-fabric.jar"
       },
       "build": null,
       "closure": [
@@ -734,7 +715,7 @@
         "file_id": null,
         "project_id": "uA5LOlSs",
         "slug": "monsters-in-the-closet-reborn",
-        "version_id": "CO8ilXMj"
+        "version_id": "qGV7PEXO"
       },
       "local": null,
       "metadata": {
@@ -748,25 +729,23 @@
         "name": "Monsters in the Closet Reborn",
         "version": "1.0.3"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2"
+        "26.3"
       ]
     },
     {
       "artifact": {
-        "filename": "servercore-fabric-1.5.19+26.1.2.jar",
-        "sha512": "056d56d74508bf34f25ded9323a721be915b9273796100ee81c4a867717364539285b4ae9749e360d6699d485e3fba0561502a8c94979684b0cf79ce8e80afcd",
-        "size": 920689,
-        "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/H6TboTA2/servercore-fabric-1.5.19%2B26.1.2.jar"
+        "filename": "servercore-fabric-1.5.21+26.3.jar",
+        "sha512": "6d12803a0d42eb619ac3bbd4b6eab7fc585e3ab9cadf32cee4656c8326a25f110e9952fc59b1356d55b3a252d6e61cf5d983207a0480322580cd4287e536d28e",
+        "size": 899475,
+        "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/YNdFPSov/servercore-fabric-1.5.21%2B26.3.jar"
       },
       "build": null,
       "closure": [
@@ -780,7 +759,7 @@
         "file_id": null,
         "project_id": "4WWQxlQP",
         "slug": "servercore",
-        "version_id": "H6TboTA2"
+        "version_id": "YNdFPSov"
       },
       "local": null,
       "metadata": {
@@ -792,17 +771,17 @@
         "license": "MIT",
         "missing": [],
         "name": "ServerCore",
-        "version": "1.5.19+26.1.2"
+        "version": "1.5.21+26.3"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1.2"
+        "26.3"
       ]
     },
     {
@@ -838,10 +817,10 @@
         "name": "spark",
         "version": "1.10.187-fabric"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
@@ -892,10 +871,10 @@
     },
     {
       "artifact": {
-        "filename": "t_and_t-fabric-neoforge-1.13.11.jar",
-        "sha512": "e318ec6ea4c15b456c188fdaec3447b8ae875efa21961be5fc365a50aacf4bd7b6b939950a48707a20764a78c42eea37e19052e3cc55c843e147dfb788c2e959",
-        "size": 3566810,
-        "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/eN3WLQ3P/t_and_t-fabric-neoforge-1.13.11.jar"
+        "filename": "t_and_t-fabric-neoforge-1.13.13.jar",
+        "sha512": "bd0469d23a80d1bbbb0a3696b3c1a62f90cc5ad16e4cc58fe9e0e08e7453c3015ff7619b1d429106a034279b46fe909a0962b6dc9e970920f717fc518d9e292d",
+        "size": 3194933,
+        "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/vHZIKy6e/t_and_t-fabric-neoforge-1.13.13.jar"
       },
       "build": null,
       "closure": [
@@ -917,7 +896,7 @@
         "file_id": null,
         "project_id": "DjLobEOy",
         "slug": "towns-and-towers",
-        "version_id": "eN3WLQ3P"
+        "version_id": "vHZIKy6e"
       },
       "local": null,
       "metadata": {
@@ -931,26 +910,23 @@
         "license": "CC-BY-NC-SA-4.0",
         "missing": [],
         "name": "Towns and Towers",
-        "version": "1.13.11"
+        "version": "1.13.13"
       },
-      "reason": null,
-      "selectable": true,
+      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
+      "selectable": false,
       "source": "modrinth",
-      "status": "compatible",
+      "status": "unsupported_fallback",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2",
-        "26.2"
+        "26.3"
       ]
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:be786431525a89ea7ff6082189d62b25af90efd0c541adeab59a7370ebd915b8",
-  "minecraft_version": "26.1.2",
+  "inputs_hash": "sha256:95a42d899264187fb50eac45b5f94ad5c2d9917f0b0a88562cf1809c1f1b7e3d",
+  "minecraft_version": "26.4",
   "runtime": {
     "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
     "base_image": "eclipse-temurin:25-jre",
@@ -966,8 +942,8 @@
           "url": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar"
         },
         "server": {
-          "sha1": "97ccd4c0ed3f81bbb7bfacddd1090b0c56f9bc51",
-          "url": "https://piston-data.mojang.com/v1/objects/97ccd4c0ed3f81bbb7bfacddd1090b0c56f9bc51/server.jar"
+          "sha1": "61082a6d523bb729ae1e775a0c3c74bdee576c27",
+          "url": "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar"
         }
       },
       "installer_version": "1.1.2"
