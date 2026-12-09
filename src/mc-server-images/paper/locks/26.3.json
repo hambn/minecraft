@@ -844,10 +844,10 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:9efcdfc8709562123261331c2035930f761403bb40271c4b74e2b4f58238e03c",
+  "inputs_hash": "sha256:54d7a637f37141fe2723c7b48e3a70852829039e0b5a0803064a7f9bad0b07a7",
   "minecraft_version": "26.3",
   "runtime": {
-    "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
+    "base_digest": "sha256:dfc3c9a1ed9f76349636383b3d207457dbf79738a392d6318a02a4f893931658",
     "base_image": "eclipse-temurin:25-jre",
     "java_major": 25
   },
