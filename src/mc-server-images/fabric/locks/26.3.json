@@ -250,10 +250,10 @@
     },
     {
       "artifact": {
-        "filename": "fabric-api-0.168.0+26.3.jar",
-        "sha512": "5637dc2caeb6b1c397340f8066b4ec3db442ba1b1a4801a10a8f76e9466b2fd7bae0da856fd7cc38d1f32d0b40d530e3e5b18395e4eb26f9f54c86089e771e21",
-        "size": 1875408,
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/MkVuWdxf/fabric-api-0.168.0%2B26.3.jar"
+        "filename": "fabric-api-0.169.0+26.3.jar",
+        "sha512": "de3cf06d71059aeaf57f8e24ef32ca32316ef0d97b499998797807c30d87509868dad221d752658d50f0a4940342cd4dbe11ded3aa7a04b8c9c3c2c2c86b6772",
+        "size": 1830910,
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar"
       },
       "build": null,
       "closure": [
@@ -267,7 +267,7 @@
         "file_id": null,
         "project_id": "P7dR8mSH",
         "slug": "fabric-api",
-        "version_id": "MkVuWdxf"
+        "version_id": "nhe4QKNC"
       },
       "local": null,
       "metadata": {
@@ -280,7 +280,7 @@
         "license": "Apache-2.0",
         "missing": [],
         "name": "Fabric API",
-        "version": "0.168.0+26.3"
+        "version": "0.169.0+26.3"
       },
       "reason": null,
       "selectable": true,
@@ -786,10 +786,10 @@
     },
     {
       "artifact": {
-        "filename": "spark-1.10.187-fabric.jar",
-        "sha512": "c74bf5d5a16b2445ec6ea717eac756412b272a8015e91f91a7bf5a27e6f2f99c4a11878d434510f941f37b0344b3a7d1ba0dd6c34e80642762c48fb6e9a93894",
-        "size": 3838499,
-        "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/e3hsPc1o/spark-1.10.187-fabric.jar"
+        "filename": "spark-1.10.199-fabric.jar",
+        "sha512": "fbef8982187aa4d94f1a06a80839f4ce6ee0a332bfe19caa78ccc4131e775f8b1ce94364eacec01e0f4106ba1043bbc5879a37f75e7da89a9d63ee16b87572bc",
+        "size": 4923501,
+        "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/9no1HuPN/spark-1.10.199-fabric.jar"
       },
       "build": null,
       "closure": [
@@ -803,7 +803,7 @@
         "file_id": null,
         "project_id": "l6YH9Als",
         "slug": "spark",
-        "version_id": "e3hsPc1o"
+        "version_id": "9no1HuPN"
       },
       "local": null,
       "metadata": {
@@ -815,7 +815,7 @@
         "license": "GPL-3.0-only",
         "missing": [],
         "name": "spark",
-        "version": "1.10.187-fabric"
+        "version": "1.10.199-fabric"
       },
       "reason": null,
       "selectable": true,
@@ -925,10 +925,10 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:541d08046b5b982b329579703eb1b3d5ffd4fef9a93cb28b0e3fe94854104cc4",
+  "inputs_hash": "sha256:39ba29d09413be202de4f5b10b44aebb895b6e32fc11ea86e2366cce9d16afe1",
   "minecraft_version": "26.3",
   "runtime": {
-    "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
+    "base_digest": "sha256:dfc3c9a1ed9f76349636383b3d207457dbf79738a392d6318a02a4f893931658",
     "base_image": "eclipse-temurin:25-jre",
     "java_major": 25
   },
