@@ -784,10 +784,10 @@
     },
     {
       "artifact": {
-        "filename": "spark-1.10.187-neoforge.jar",
-        "sha512": "130c6f529346cd275460070491a47d76c0e61b30f1d02530e97aae7fce3eccba2b82b4e3bef5abe5febff62daf53066a235d843a94e81fed2ecf1def5946349a",
-        "size": 3910570,
-        "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/HwHxykP9/spark-1.10.187-neoforge.jar"
+        "filename": "spark-1.10.199-neoforge.jar",
+        "sha512": "05b1ee9d31b03bf78e6790d1a5e36f3e26b5dbdc5d8816d6f6d8e2d2b9f18d96971ed024ce6016291932488084ce9aec1f0b9d0ae9f30a27d2d49643f8da653c",
+        "size": 4993602,
+        "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/u4Ha0T7H/spark-1.10.199-neoforge.jar"
       },
       "build": null,
       "closure": [
@@ -801,7 +801,7 @@
         "file_id": null,
         "project_id": "l6YH9Als",
         "slug": "spark",
-        "version_id": "HwHxykP9"
+        "version_id": "u4Ha0T7H"
       },
       "local": null,
       "metadata": {
@@ -813,7 +813,7 @@
         "license": "GPL-3.0-only",
         "missing": [],
         "name": "spark",
-        "version": "1.10.187-neoforge"
+        "version": "1.10.199-neoforge"
       },
       "reason": null,
       "selectable": true,
@@ -925,10 +925,10 @@
     }
   ],
   "image": "minecraft-server-neoforge",
-  "inputs_hash": "sha256:b39fe49b907c508388f1ecb1f4176fea089c5406a8e90aa60b7cf9d5299eede1",
+  "inputs_hash": "sha256:41b7bd1c9b67617b93bf8fca79e0916a0ba8ebbdfcf9f3aee5c2a29d68aa65d3",
   "minecraft_version": "26.2",
   "runtime": {
-    "base_digest": "sha256:9d77fb5aea608a432ba5d27f56955e785b8f7f2f646672f702d1c662d4de556c",
+    "base_digest": "sha256:dfc3c9a1ed9f76349636383b3d207457dbf79738a392d6318a02a4f893931658",
     "base_image": "eclipse-temurin:25-jre",
     "java_major": 25
   },
