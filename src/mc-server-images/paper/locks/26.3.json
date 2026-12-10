@@ -276,10 +276,10 @@
     },
     {
       "artifact": {
-        "filename": "LuckPerms-Bukkit-5.5.71.jar",
-        "sha512": "188a91f0a543d23bfda32385fca6db63d61e49c8a422bd452a260bd9cbc6a7d7fe45071199e9fca8f3ce43c2b41ee84fd315bd15464577028ff3951a7d4fab27",
-        "size": 1501521,
-        "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/b0mk8uS6/LuckPerms-Bukkit-5.5.71.jar"
+        "filename": "LuckPerms-Bukkit-5.5.95.jar",
+        "sha512": "4d9fab157dafa710fb3277b2b5ade1d01590e14cef17e0210acc36360aa3d5a0987d5878424c8c4f643ea1922870c63e2026180092a49cf33d6eaa0db111648f",
+        "size": 1509558,
+        "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/kDV5uNjT/LuckPerms-Bukkit-5.5.95.jar"
       },
       "build": null,
       "closure": [
@@ -293,7 +293,7 @@
         "file_id": null,
         "project_id": "Vebnzrzj",
         "slug": "luckperms",
-        "version_id": "b0mk8uS6"
+        "version_id": "kDV5uNjT"
       },
       "local": null,
       "metadata": {
@@ -305,7 +305,7 @@
         "license": "MIT",
         "missing": [],
         "name": "LuckPerms",
-        "version": "v5.5.71-bukkit"
+        "version": "v5.5.95-bukkit"
       },
       "reason": null,
       "selectable": true,
@@ -382,7 +382,8 @@
         "26.1.1",
         "26.1.2",
         "26.2",
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -502,7 +503,8 @@
         "26.1.1",
         "26.1.2",
         "26.2",
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -845,7 +847,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:e5decb9af5627fad836d14823c9aa6bf570fac8e1d96b9ae0e863335faae9e0a",
+  "inputs_hash": "sha256:b3c559ea198af6ffe9caaa51a5ab9b98193b6743c37fc7d242dd5bdab493b723",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:dfc3c9a1ed9f76349636383b3d207457dbf79738a392d6318a02a4f893931658",
