@@ -443,10 +443,10 @@
     },
     {
       "artifact": {
-        "filename": "ketket-graves-2.5.jar",
-        "sha512": "a392fcf6d806c3e327a78a9acd7cd3ac9db12bc04a30e9d8e71ca1dd6d755705f3b6a42e6c36eb8b4f2cbfa7f972e70c676262fd986a5fde967e50405a8ae566",
-        "size": 236112,
-        "url": "https://cdn.modrinth.com/data/bYcfmIoG/versions/O8jufnA9/ketket-graves-2.5.jar"
+        "filename": "graves-v2.6+mod.jar",
+        "sha512": "5bd43f1ada484606d49eb10132d69a3b988a066e655304830f88a469b012a88d7759fd756a9152e77715160ff4be2e2591d17f16495bf0a451eec2489260a6a0",
+        "size": 197198,
+        "url": "https://cdn.modrinth.com/data/bYcfmIoG/versions/eoqNGre6/graves-v2.6%2Bmod.jar"
       },
       "build": null,
       "closure": [
@@ -460,7 +460,7 @@
         "file_id": null,
         "project_id": "bYcfmIoG",
         "slug": "ketket-graves",
-        "version_id": "O8jufnA9"
+        "version_id": "eoqNGre6"
       },
       "local": null,
       "metadata": {
@@ -472,7 +472,7 @@
         "license": "MIT",
         "missing": [],
         "name": "Graves",
-        "version": "2.5+mod"
+        "version": "2.6+mod"
       },
       "reason": null,
       "selectable": true,
@@ -482,7 +482,8 @@
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -925,7 +926,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:39ba29d09413be202de4f5b10b44aebb895b6e32fc11ea86e2366cce9d16afe1",
+  "inputs_hash": "sha256:14ae259104e9967021d735fda373f762db4ca218d79a36973131008472f46198",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:dfc3c9a1ed9f76349636383b3d207457dbf79738a392d6318a02a4f893931658",

@@ -250,10 +250,10 @@
     },
     {
       "artifact": {
-        "filename": "fabric-api-0.169.2+26.4.jar",
-        "sha512": "50d2cff72a6ddeae4c29bf627a5725b9215325f375af92d5f8ce6e2fe1a19be5f4b446e40fefb0271f48e16faab28b10cb1504e9c8d4dbf46273512089a27035",
-        "size": 1838438,
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6dNjdXKe/fabric-api-0.169.2%2B26.4.jar"
+        "filename": "fabric-api-0.169.3+26.4.jar",
+        "sha512": "4c9ff353ab454881448714bbbeceff68578822fb18455b6f2cd980ab43b3398b00a4bae06957c7f9bdc9ae3b800f27968530100f810eb194cb45cb32245b2f55",
+        "size": 1838436,
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/QTMtwM7B/fabric-api-0.169.3%2B26.4.jar"
       },
       "build": null,
       "closure": [
@@ -267,7 +267,7 @@
         "file_id": null,
         "project_id": "P7dR8mSH",
         "slug": "fabric-api",
-        "version_id": "6dNjdXKe"
+        "version_id": "QTMtwM7B"
       },
       "local": null,
       "metadata": {
@@ -280,7 +280,7 @@
         "license": "Apache-2.0",
         "missing": [],
         "name": "Fabric API",
-        "version": "0.169.2+26.4"
+        "version": "0.169.3+26.4"
       },
       "reason": null,
       "selectable": true,
@@ -443,10 +443,10 @@
     },
     {
       "artifact": {
-        "filename": "ketket-graves-2.5.jar",
-        "sha512": "a392fcf6d806c3e327a78a9acd7cd3ac9db12bc04a30e9d8e71ca1dd6d755705f3b6a42e6c36eb8b4f2cbfa7f972e70c676262fd986a5fde967e50405a8ae566",
-        "size": 236112,
-        "url": "https://cdn.modrinth.com/data/bYcfmIoG/versions/O8jufnA9/ketket-graves-2.5.jar"
+        "filename": "graves-v2.6+mod.jar",
+        "sha512": "5bd43f1ada484606d49eb10132d69a3b988a066e655304830f88a469b012a88d7759fd756a9152e77715160ff4be2e2591d17f16495bf0a451eec2489260a6a0",
+        "size": 197198,
+        "url": "https://cdn.modrinth.com/data/bYcfmIoG/versions/eoqNGre6/graves-v2.6%2Bmod.jar"
       },
       "build": null,
       "closure": [
@@ -460,7 +460,7 @@
         "file_id": null,
         "project_id": "bYcfmIoG",
         "slug": "ketket-graves",
-        "version_id": "O8jufnA9"
+        "version_id": "eoqNGre6"
       },
       "local": null,
       "metadata": {
@@ -472,17 +472,18 @@
         "license": "MIT",
         "missing": [],
         "name": "Graves",
-        "version": "2.5+mod"
+        "version": "2.6+mod"
       },
-      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
-      "selectable": false,
+      "reason": null,
+      "selectable": true,
       "source": "modrinth",
-      "status": "unsupported_fallback",
+      "status": "compatible",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -921,7 +922,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:e4add46b6c49cae39eff20d4c3ca65d9f327ac3a67a9c4965ab68b9c57157dc2",
+  "inputs_hash": "sha256:d5391fc44d648321163b1f52a58078aab3fe21ce8b44d849becf3061e4dad2d3",
   "minecraft_version": "26.4",
   "runtime": {
     "base_digest": "sha256:dfc3c9a1ed9f76349636383b3d207457dbf79738a392d6318a02a4f893931658",
