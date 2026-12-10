@@ -50,10 +50,10 @@
     },
     {
       "artifact": {
-        "filename": "CoreProtect-CE-24.1.jar",
-        "sha512": "76aad727528ddb990bbee5069f8ef3fcd018ae0bcdea89b965be2485e828633eb068672e841be64e550c8474f901a24d8c15c7bd44c2bd6c96244e1e58de0c95",
-        "size": 1113283,
-        "url": "https://cdn.modrinth.com/data/Lu3KuzdV/versions/3sehX6Sg/CoreProtect-CE-24.1.jar"
+        "filename": "CoreProtect-CE-25.0.jar",
+        "sha512": "b133bc0b06f267928a8ba0ce2e7ac8fea657db234b06185fa6ab620b5366f2688eaff7ba2a88d64c418d86c0fe1f7ce0211bc0cd38dd522288aa03010b17b911",
+        "size": 14177875,
+        "url": "https://cdn.modrinth.com/data/Lu3KuzdV/versions/PTDli43x/CoreProtect-CE-25.0.jar"
       },
       "build": null,
       "closure": [
@@ -67,7 +67,7 @@
         "file_id": null,
         "project_id": "Lu3KuzdV",
         "slug": "coreprotect",
-        "version_id": "3sehX6Sg"
+        "version_id": "PTDli43x"
       },
       "local": null,
       "metadata": {
@@ -79,12 +79,12 @@
         "license": "Artistic-2.0",
         "missing": [],
         "name": "CoreProtect",
-        "version": "24.1"
+        "version": "25.0"
       },
-      "reason": "supports Minecraft 1.16.5, 1.17, 1.17.1, 1.18, 1.18.1, 1.18.2, 1.19, 1.19.1, 1.19.2, 1.19.3, 1.19.4, 1.20, 1.20.1, 1.20.2, 1.20.3, 1.20.4, 1.20.5, 1.20.6, 1.21, 1.21.1, 1.21.2, 1.21.3, 1.21.4, 1.21.5, 1.21.6, 1.21.7, 1.21.8, 1.21.9, 1.21.10, 1.21.11, 26.1, 26.1.1, 26.1.2, 26.2 (bukkit, paper, spigot); this image is Minecraft 26.3 (paper 273)",
-      "selectable": false,
+      "reason": null,
+      "selectable": true,
       "source": "modrinth",
-      "status": "unsupported_fallback",
+      "status": "compatible",
       "supported_loaders": [
         "bukkit",
         "paper",
@@ -124,7 +124,8 @@
         "26.1",
         "26.1.1",
         "26.1.2",
-        "26.2"
+        "26.2",
+        "26.3"
       ]
     },
     {
@@ -844,7 +845,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:54d7a637f37141fe2723c7b48e3a70852829039e0b5a0803064a7f9bad0b07a7",
+  "inputs_hash": "sha256:e5decb9af5627fad836d14823c9aa6bf570fac8e1d96b9ae0e863335faae9e0a",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:dfc3c9a1ed9f76349636383b3d207457dbf79738a392d6318a02a4f893931658",

@@ -50,10 +50,10 @@
     },
     {
       "artifact": {
-        "filename": "CoreProtect-CE-24.1.jar",
-        "sha512": "76aad727528ddb990bbee5069f8ef3fcd018ae0bcdea89b965be2485e828633eb068672e841be64e550c8474f901a24d8c15c7bd44c2bd6c96244e1e58de0c95",
-        "size": 1113283,
-        "url": "https://cdn.modrinth.com/data/Lu3KuzdV/versions/3sehX6Sg/CoreProtect-CE-24.1.jar"
+        "filename": "CoreProtect-CE-25.0.jar",
+        "sha512": "b133bc0b06f267928a8ba0ce2e7ac8fea657db234b06185fa6ab620b5366f2688eaff7ba2a88d64c418d86c0fe1f7ce0211bc0cd38dd522288aa03010b17b911",
+        "size": 14177875,
+        "url": "https://cdn.modrinth.com/data/Lu3KuzdV/versions/PTDli43x/CoreProtect-CE-25.0.jar"
       },
       "build": null,
       "closure": [
@@ -67,7 +67,7 @@
         "file_id": null,
         "project_id": "Lu3KuzdV",
         "slug": "coreprotect",
-        "version_id": "3sehX6Sg"
+        "version_id": "PTDli43x"
       },
       "local": null,
       "metadata": {
@@ -79,7 +79,7 @@
         "license": "Artistic-2.0",
         "missing": [],
         "name": "CoreProtect",
-        "version": "24.1"
+        "version": "25.0"
       },
       "reason": null,
       "selectable": true,
@@ -124,7 +124,8 @@
         "26.1",
         "26.1.1",
         "26.1.2",
-        "26.2"
+        "26.2",
+        "26.3"
       ]
     },
     {
@@ -860,7 +861,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:e03fcbdb0bb828b11bf4edd36bb3f76b39b8f1c2a3be95fae9b2a78ddb73304c",
+  "inputs_hash": "sha256:c626a5c46ba5cf5851cd02ba10722c5257e187cbb6f6dcde56878b91635fb4d6",
   "minecraft_version": "26.1.2",
   "runtime": {
     "base_digest": "sha256:dfc3c9a1ed9f76349636383b3d207457dbf79738a392d6318a02a4f893931658",
