@@ -488,10 +488,10 @@
     },
     {
       "artifact": {
-        "filename": "krypton-0.3.2.jar",
-        "sha512": "d1d57ebd41395b75b01f130cd9503eb8d208212424a399ff9f367f50be8fbc1c6472442b33c686e777c3148f6a609520e8fb732c755157c358cb207fd4d1123a",
-        "size": 268849,
-        "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/UugdIYJw/krypton-0.3.2.jar"
+        "filename": "krypton-0.3.3.jar",
+        "sha512": "bc716c934419c7aef55d5d421332cfa7714f371d56ccbf99924f7448e2c2948d43c959e2eb4fb76d4f1adea3e6838e46090f2ef0d5e32af7fddce16b8359c45f",
+        "size": 273221,
+        "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/2nI9XGAq/krypton-0.3.3.jar"
       },
       "build": null,
       "closure": [
@@ -505,7 +505,7 @@
         "file_id": null,
         "project_id": "fQEb0iXm",
         "slug": "krypton",
-        "version_id": "UugdIYJw"
+        "version_id": "2nI9XGAq"
       },
       "local": null,
       "metadata": {
@@ -517,17 +517,17 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Krypton",
-        "version": "0.3.2"
+        "version": "0.3.3"
       },
-      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
-      "selectable": false,
+      "reason": null,
+      "selectable": true,
       "source": "modrinth",
-      "status": "unsupported_fallback",
+      "status": "compatible",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.3"
+        "26.4"
       ]
     },
     {
@@ -922,7 +922,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:d5391fc44d648321163b1f52a58078aab3fe21ce8b44d849becf3061e4dad2d3",
+  "inputs_hash": "sha256:6ce6cdba15c0a2d999f52f3c6eda09e3fa39fe21a6fcd67a39387c801f352257",
   "minecraft_version": "26.4",
   "runtime": {
     "base_digest": "sha256:dfc3c9a1ed9f76349636383b3d207457dbf79738a392d6318a02a4f893931658",
