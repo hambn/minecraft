@@ -2,7 +2,7 @@
   "schema": 1,
   "server": "fabric",
   "image": "ghcr.io/hambn/minecraft-server-fabric",
-  "updated_at": "2026-12-10T22:30:16Z",
+  "updated_at": "2026-12-11T14:58:02Z",
   "window": [
     "26.4",
     "26.3",
@@ -14,20 +14,20 @@
   "targets": {
     "26.4": {
       "state": "published",
-      "digest": "sha256:835d5d63338c1b9be68eead18fef549ec269d4409fe31e4fde2356cf2b289c13",
-      "published_at": "2026-12-10T22:30:16Z",
+      "digest": "sha256:aa7f112ee488498655a6b0071e6b103146c204510824a4e7b5c3024b93fdd76b",
+      "published_at": "2026-12-11T14:58:02Z",
       "lock": "26.4.json"
     },
     "26.3": {
       "state": "published",
-      "digest": "sha256:699d4287887ca31ca24570a53a368253aea35d3e45891d963cce9d8eb6ea6996",
-      "published_at": "2026-12-10T02:56:34Z",
+      "digest": "sha256:bef31355d49843556f1786e3cf3e4adc4664dac416f6f563f90a99272d4b720e",
+      "published_at": "2026-12-11T14:58:02Z",
       "lock": "26.3.json"
     },
     "26.2": {
       "state": "published",
-      "digest": "sha256:49f3c24e7120ad5f51263d8c660935163335ac4bffa9d88d37ea6029f7d725b1",
-      "published_at": "2026-12-09T11:11:39Z",
+      "digest": "sha256:3fbf1fc62907671bd50b56fa4cc864b9701ea4956f266493821bbb5066bc6386",
+      "published_at": "2026-12-11T14:58:02Z",
       "lock": "26.2.json"
     }
   }
