@@ -2,10 +2,10 @@
   "entries": [
     {
       "artifact": {
-        "filename": "Chunky-Paper-1.5.66.jar",
-        "sha512": "c67b14569b8624d8d4ca550f0a064703e144d388073b4c34a913c3bd34ea39351bef504542101d7f85b499b4de95c24d027a62ee64aad3f9a7051ae4bec80c52",
-        "size": 396960,
-        "url": "https://cdn.modrinth.com/data/fALzjamp/versions/RBuKjN4k/Chunky-Paper-1.5.66.jar"
+        "filename": "Chunky-Paper-1.5.120.jar",
+        "sha512": "27437952d829682fd8b066244ce1de236f13ebc7d6bdb8ae766bcc7b9bb440dd661c6a00971b080531066d61b03fc921011a5b32e5dcf517ae95911b09ee4182",
+        "size": 405400,
+        "url": "https://cdn.modrinth.com/data/fALzjamp/versions/IGu4woND/Chunky-Paper-1.5.120.jar"
       },
       "build": null,
       "closure": [
@@ -19,7 +19,7 @@
         "file_id": null,
         "project_id": "fALzjamp",
         "slug": "chunky",
-        "version_id": "RBuKjN4k"
+        "version_id": "IGu4woND"
       },
       "local": null,
       "metadata": {
@@ -31,7 +31,7 @@
         "license": "GPL-3.0-only",
         "missing": [],
         "name": "Chunky",
-        "version": "1.5.66"
+        "version": "1.5.120"
       },
       "reason": null,
       "selectable": true,
@@ -45,7 +45,8 @@
         "26.1.1",
         "26.1.2",
         "26.2",
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -515,10 +516,10 @@
     },
     {
       "artifact": {
-        "filename": "ViaBackwards-5.12.3.jar",
-        "sha512": "b12ab40b131cef51458548bbd462a0c1322c66367749bb667ba869c0c8ccd17ad02633a6374356e420ff4ab7fe04086d865a9ab30fad6091588c988c0108fd7e",
-        "size": 1438124,
-        "url": "https://cdn.modrinth.com/data/NpvuJQoq/versions/Z5xofDU6/ViaBackwards-5.12.3.jar"
+        "filename": "ViaBackwards-5.13.0.jar",
+        "sha512": "d4eafb0f69c1d342dc88b56779526faf92c0873ed801b5d87f342d62eab3eecf81c4e658650a9ddd61e2854a0f8480675b1b7c7ca70d66e145fb7addb8a269d8",
+        "size": 1440114,
+        "url": "https://cdn.modrinth.com/data/NpvuJQoq/versions/LXAcsvtV/ViaBackwards-5.13.0.jar"
       },
       "build": null,
       "closure": [
@@ -538,7 +539,7 @@
         "file_id": null,
         "project_id": "NpvuJQoq",
         "slug": "viabackwards",
-        "version_id": "Z5xofDU6"
+        "version_id": "LXAcsvtV"
       },
       "local": null,
       "metadata": {
@@ -552,7 +553,7 @@
         "license": "GPL-3.0-only",
         "missing": [],
         "name": "ViaBackwards",
-        "version": "5.12.3"
+        "version": "5.13.0"
       },
       "reason": null,
       "selectable": true,
@@ -621,15 +622,16 @@
         "26.1.1",
         "26.1.2",
         "26.2",
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
       "artifact": {
-        "filename": "ViaVersion-5.12.3.jar",
-        "sha512": "9255b7d27e4753b4f1c276136f238cb62f6e72205b84179f9968b1334188f9adb4ed88e7db8f3784008434cfcbaf3ccdacd0bc4267b0c5da7aaa227b4bde65fe",
-        "size": 6542407,
-        "url": "https://cdn.modrinth.com/data/P1OZGk5p/versions/MBRBVfoZ/ViaVersion-5.12.3.jar"
+        "filename": "ViaVersion-5.13.0.jar",
+        "sha512": "9d43d3664a01412a8013b227f5e2df8b0d52c13028ed527fc246ab2805a53b37afa51257dd9df92ae6a4905c6330c27cc4526bc526457f5378bb5ddbd311e636",
+        "size": 6597425,
+        "url": "https://cdn.modrinth.com/data/P1OZGk5p/versions/pUWEudRB/ViaVersion-5.13.0.jar"
       },
       "build": null,
       "closure": [
@@ -643,7 +645,7 @@
         "file_id": null,
         "project_id": "P1OZGk5p",
         "slug": "viaversion",
-        "version_id": "MBRBVfoZ"
+        "version_id": "pUWEudRB"
       },
       "local": null,
       "metadata": {
@@ -657,7 +659,7 @@
         "license": "GPL-3.0-or-later",
         "missing": [],
         "name": "ViaVersion",
-        "version": "5.12.3"
+        "version": "5.13.0"
       },
       "reason": null,
       "selectable": true,
@@ -741,7 +743,8 @@
         "26.1.1",
         "26.1.2",
         "26.2",
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -854,7 +857,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:2d6c299bbdd45a2c1ac8e538047c6c972e251ea0788d3d4c3777aeeb0e48f0ee",
+  "inputs_hash": "sha256:b998a299fe9af1539216832ef4b4a77cbdf7231ff081ac3e50ab0b19e87c5cc7",
   "minecraft_version": "26.2",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
