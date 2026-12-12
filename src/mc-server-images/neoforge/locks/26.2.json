@@ -2,10 +2,10 @@
   "entries": [
     {
       "artifact": {
-        "filename": "Chunky-NeoForge-1.5.66.jar",
-        "sha512": "1ec3a20a1338fb3dbfb4c637e2369138e9c5de01e638198c8051c71c86cfdc64ad993cc6e8268beab774969700829efafc8894a6a7656ae4a833e60e05190542",
-        "size": 441998,
-        "url": "https://cdn.modrinth.com/data/fALzjamp/versions/sDFaDSkE/Chunky-NeoForge-1.5.66.jar"
+        "filename": "Chunky-NeoForge-1.5.116.jar",
+        "sha512": "7165fc0c202165ca934aa51390ac6e39fa6d370fdf64b7494c7713d8304970e77fb90eebb86bedcd5c2f5c41b58e626f130088b37939c05fd886b3853c99b58e",
+        "size": 450295,
+        "url": "https://cdn.modrinth.com/data/fALzjamp/versions/6GAXXUsj/Chunky-NeoForge-1.5.116.jar"
       },
       "build": null,
       "closure": [
@@ -19,7 +19,7 @@
         "file_id": null,
         "project_id": "fALzjamp",
         "slug": "chunky",
-        "version_id": "sDFaDSkE"
+        "version_id": "6GAXXUsj"
       },
       "local": null,
       "metadata": {
@@ -31,7 +31,7 @@
         "license": "GPL-3.0-only",
         "missing": [],
         "name": "Chunky",
-        "version": "1.5.66"
+        "version": "1.5.116"
       },
       "reason": null,
       "selectable": true,
@@ -925,7 +925,7 @@
     }
   ],
   "image": "minecraft-server-neoforge",
-  "inputs_hash": "sha256:547a68e7afb8da5997d730decc859836f1387c909d7cad86e2f808af1c5cca35",
+  "inputs_hash": "sha256:011632f16d2825071cb94ad8907ba8dddeb71169f4af94a0a9d5f226611ca425",
   "minecraft_version": "26.2",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
