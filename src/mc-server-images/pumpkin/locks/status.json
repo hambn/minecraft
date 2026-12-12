@@ -2,25 +2,19 @@
   "schema": 1,
   "server": "pumpkin",
   "image": "ghcr.io/hambn/minecraft-server-pumpkin",
-  "updated_at": "2026-12-11T16:07:44Z",
+  "updated_at": "2026-12-12T10:24:39Z",
   "window": [
-    "26.3"
-  ],
-  "upcoming": [
     "26.4"
   ],
-  "latest": "26.3",
+  "upcoming": [],
+  "latest": "26.4",
   "latest_outside_window": false,
   "targets": {
     "26.4": {
-      "state": "pending",
-      "reason": "Pumpkin (c31bd120f856) supports Minecraft 26.3, not 26.4"
-    },
-    "26.3": {
       "state": "published",
-      "digest": "sha256:c021cbc62161f11714e2c3d334c5bacd4f15e135839500b1cb61030f828ed220",
-      "published_at": "2026-12-11T16:07:44Z",
-      "lock": "26.3.json"
+      "digest": "sha256:e11e034dcde2e0d1be18b6739df1eea3813c0ce048781a48c8231d413dcd84ba",
+      "published_at": "2026-12-12T10:24:39Z",
+      "lock": "26.4.json"
     }
   }
 }
