@@ -164,7 +164,7 @@
         "name": "EssentialsX",
         "version": "2.22.0"
       },
-      "reason": "supports Minecraft 1.8.8, 1.8.9, 1.9.4, 1.10.2, 1.11.2, 1.12.2, 1.13.2, 1.14.4, 1.15.2, 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.6, 1.21.11, 26.1.2 (bukkit, paper, spigot); this image is Minecraft 26.3 (paper 273)",
+      "reason": "supports Minecraft 1.8.8, 1.8.9, 1.9.4, 1.10.2, 1.11.2, 1.12.2, 1.13.2, 1.14.4, 1.15.2, 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.6, 1.21.11, 26.1.2 (bukkit, paper, spigot); this image is Minecraft 26.3 (paper 277)",
       "selectable": false,
       "source": "modrinth",
       "status": "unsupported_fallback",
@@ -850,7 +850,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:4bc2c687eba0d3c0648f8b2e36ebd2d9611a5a78e5c87f30b3f12c44e6320489",
+  "inputs_hash": "sha256:c3058e01d656baea18009ffc9544ef80e8dde1c244c9e2b6872362b5f2cf06e2",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
@@ -861,16 +861,16 @@
   "server": "paper",
   "server_build": {
     "details": {
-      "build": 273,
+      "build": 277,
       "channel": "STABLE",
       "downloads": {
         "paper": {
-          "sha256": "2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364",
-          "url": "https://fill-data.papermc.io/v1/objects/2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364/paper-26.3-273.jar"
+          "sha256": "7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425",
+          "url": "https://fill-data.papermc.io/v1/objects/7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425/paper-26.3-277.jar"
         }
       }
     },
-    "loader_version": "273",
+    "loader_version": "277",
     "reason": null,
     "status": "available"
   }
