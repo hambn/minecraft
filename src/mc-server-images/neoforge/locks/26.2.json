@@ -275,7 +275,8 @@
         "26.1.1",
         "26.1.2",
         "26.2",
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -925,7 +926,7 @@
     }
   ],
   "image": "minecraft-server-neoforge",
-  "inputs_hash": "sha256:011632f16d2825071cb94ad8907ba8dddeb71169f4af94a0a9d5f226611ca425",
+  "inputs_hash": "sha256:d80f610f5c89a6b66facf4e417b4f055446967dd4f3698d87c363ee9f101688b",
   "minecraft_version": "26.2",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
