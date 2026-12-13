@@ -2,7 +2,7 @@
   "schema": 1,
   "server": "neoforge",
   "image": "ghcr.io/hambn/minecraft-server-neoforge",
-  "updated_at": "2026-12-13T04:39:07Z",
+  "updated_at": "2026-12-13T21:54:18Z",
   "window": [
     "26.3",
     "26.2",
@@ -20,20 +20,20 @@
     },
     "26.3": {
       "state": "published",
-      "digest": "sha256:d60ad08162a1b72565567adfda27c20e4045db1170b1878b1275630a96e69ab1",
-      "published_at": "2026-12-13T04:39:07Z",
+      "digest": "sha256:a2e09230678057ab729e1dbc99556eb8c864c13cd8fded01af4ee6c291f1fd25",
+      "published_at": "2026-12-13T21:54:18Z",
       "lock": "26.3.json"
     },
     "26.2": {
       "state": "published",
-      "digest": "sha256:eabe342da55bf903daf43ab5400cc3e8fbba7d026aad0ef6f4687bbb2988f44c",
-      "published_at": "2026-12-13T04:39:07Z",
+      "digest": "sha256:fcb68280c9e029af6d7bc9fb0874a4024f528bfbaef82c385fa5c55c2817e7b9",
+      "published_at": "2026-12-13T21:54:18Z",
       "lock": "26.2.json"
     },
     "26.1.2": {
       "state": "published",
-      "digest": "sha256:b0eb72277ed87c6e79632d923c100c76fbb49de94e153a03edd64f6fe1bdb376",
-      "published_at": "2026-12-13T04:39:07Z",
+      "digest": "sha256:0c25dbe4450019f299b7af2ab7390f74142d3f231ee8bc84a9d2049b15a8730d",
+      "published_at": "2026-12-13T21:54:18Z",
       "lock": "26.1.2.json"
     }
   }

@@ -50,10 +50,10 @@
     },
     {
       "artifact": {
-        "filename": "cloth-config-neoforge-26.3.161.jar",
-        "sha512": "4dc4df89d6b31b329bfab58d48a388e4c550ecfd27fe0868c70f6b48d5a1defdfd12b4892ffc2ca13c4e18e296fa5fd807d704095a399f68dd0b861e3f26c0ea",
-        "size": 1135678,
-        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/KWfYVFYi/cloth-config-neoforge-26.3.161.jar"
+        "filename": "cloth-config-neoforge-26.3.172.jar",
+        "sha512": "36a20748f056c3dbed229a8c96c752a7d67c0ef8b70af108ccc31b5ce17164fd3c796cd32f98f06e0d02ac5ed0e48e84870f8febda21189b1e7a306df229984b",
+        "size": 1136483,
+        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/me0X3Hfe/cloth-config-neoforge-26.3.172.jar"
       },
       "build": null,
       "closure": [
@@ -67,7 +67,7 @@
         "file_id": null,
         "project_id": "9s6osm5g",
         "slug": "cloth-config",
-        "version_id": "KWfYVFYi"
+        "version_id": "me0X3Hfe"
       },
       "local": null,
       "metadata": {
@@ -79,7 +79,7 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Cloth Config API",
-        "version": "26.3.161+neoforge"
+        "version": "26.3.172+neoforge"
       },
       "reason": null,
       "selectable": true,
@@ -921,7 +921,7 @@
     }
   ],
   "image": "minecraft-server-neoforge",
-  "inputs_hash": "sha256:a577e39f31a5c1256bea340d9a1d6f5eca2e650944167d52b913b5c21fa9c435",
+  "inputs_hash": "sha256:fe51de7e87ad841e1b6ab8857ac9c791f319bc229a46f29785182962111cd625",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
