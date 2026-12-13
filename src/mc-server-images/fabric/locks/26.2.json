@@ -338,7 +338,8 @@
         "26.1.1",
         "26.1.2",
         "26.2",
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -931,7 +932,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:338b5b44701096185f56a590c3fe819c4ac4195e0d270dfcb139d29ebf900267",
+  "inputs_hash": "sha256:bc2f15c7e9f9fcc5673b6bdd48421192feed44216288292bbb77c9126cfc0b6f",
   "minecraft_version": "26.2",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",

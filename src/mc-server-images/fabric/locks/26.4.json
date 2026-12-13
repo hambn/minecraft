@@ -322,10 +322,10 @@
         "name": "FerriteCore",
         "version": "9.0.0-fabric"
       },
-      "reason": "supports Minecraft 26.1, 26.1.1, 26.1.2, 26.2, 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
-      "selectable": false,
+      "reason": null,
+      "selectable": true,
       "source": "modrinth",
-      "status": "unsupported_fallback",
+      "status": "compatible",
       "supported_loaders": [
         "fabric"
       ],
@@ -334,7 +334,8 @@
         "26.1.1",
         "26.1.2",
         "26.2",
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -918,7 +919,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:e841b0545e7b369cac924a05a799662631dd68ecdbefdd40cde94de3781a9503",
+  "inputs_hash": "sha256:8825e748ddf016855b7b9c17c078e93bed6e2381799eb88ee17f90c8e71b6b1b",
   "minecraft_version": "26.4",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
