@@ -97,10 +97,10 @@
     },
     {
       "artifact": {
-        "filename": "cloth-config-fabric-26.4.162.jar",
-        "sha512": "6a44e638303add99f52b8ad0763d0d965cc1f16080b8abbcc37c6fd372624150240452a6eb6ba48af75aa70f920f46fd0a4ff5e4bbc97b603d7dd38619313f9a",
-        "size": 1133306,
-        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/k4CorR1W/cloth-config-fabric-26.4.162.jar"
+        "filename": "cloth-config-fabric-26.4.173.jar",
+        "sha512": "8531e02454f7385ed74e94045ec4e67752d229d28e6486c0b4a51b37a2acb61394427fef2613772212f0fbdb8b10d5822fc96d8c7d7ca72cffee3f9f46a6c4a1",
+        "size": 1134145,
+        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/FFM7lJli/cloth-config-fabric-26.4.173.jar"
       },
       "build": null,
       "closure": [
@@ -114,7 +114,7 @@
         "file_id": null,
         "project_id": "9s6osm5g",
         "slug": "cloth-config",
-        "version_id": "k4CorR1W"
+        "version_id": "FFM7lJli"
       },
       "local": null,
       "metadata": {
@@ -126,7 +126,7 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Cloth Config API",
-        "version": "26.4.162+fabric"
+        "version": "26.4.173+fabric"
       },
       "reason": null,
       "selectable": true,
@@ -246,10 +246,10 @@
     },
     {
       "artifact": {
-        "filename": "fabric-api-0.169.3+26.4.jar",
-        "sha512": "4c9ff353ab454881448714bbbeceff68578822fb18455b6f2cd980ab43b3398b00a4bae06957c7f9bdc9ae3b800f27968530100f810eb194cb45cb32245b2f55",
-        "size": 1838436,
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/QTMtwM7B/fabric-api-0.169.3%2B26.4.jar"
+        "filename": "fabric-api-0.169.4+26.4.jar",
+        "sha512": "2fedf0a73f9cee4470fd84c3e6b39413f0a04d84d7a490ea47670747fb026d42d58fae04dd45113ce86e4f6f22fa52bf850d999af68e4260d3df8bde6ddc7dbb",
+        "size": 1839181,
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/7GNp109z/fabric-api-0.169.4%2B26.4.jar"
       },
       "build": null,
       "closure": [
@@ -263,7 +263,7 @@
         "file_id": null,
         "project_id": "P7dR8mSH",
         "slug": "fabric-api",
-        "version_id": "QTMtwM7B"
+        "version_id": "7GNp109z"
       },
       "local": null,
       "metadata": {
@@ -276,7 +276,7 @@
         "license": "Apache-2.0",
         "missing": [],
         "name": "Fabric API",
-        "version": "0.169.3+26.4"
+        "version": "0.169.4+26.4"
       },
       "reason": null,
       "selectable": true,
@@ -696,10 +696,10 @@
     },
     {
       "artifact": {
-        "filename": "monsters_in_the_closet_reborn-1.0.3+26.3-fabric.jar",
-        "sha512": "9102cfd1fc6a32dce6f86946815ff68832de71579e6d774d4e82cca68580dbd3a9273335aaee85ef40e192614afe535381520082cd7161096297f496cc642b59",
-        "size": 12541,
-        "url": "https://cdn.modrinth.com/data/uA5LOlSs/versions/qGV7PEXO/monsters_in_the_closet_reborn-1.0.3%2B26.3-fabric.jar"
+        "filename": "monsters_in_the_closet_reborn-1.0.3+26.4-fabric.jar",
+        "sha512": "fd6d324cd44f5ef6e92fc03081abc7d31f2725b20be7a75e0d038e053a6c555032aa98da1da993e961ec8f100148e8674501a58c8876f0a62e3f2b206791da57",
+        "size": 12540,
+        "url": "https://cdn.modrinth.com/data/uA5LOlSs/versions/as174yjl/monsters_in_the_closet_reborn-1.0.3%2B26.4-fabric.jar"
       },
       "build": null,
       "closure": [
@@ -713,7 +713,7 @@
         "file_id": null,
         "project_id": "uA5LOlSs",
         "slug": "monsters-in-the-closet-reborn",
-        "version_id": "qGV7PEXO"
+        "version_id": "as174yjl"
       },
       "local": null,
       "metadata": {
@@ -727,15 +727,15 @@
         "name": "Monsters in the Closet Reborn",
         "version": "1.0.3"
       },
-      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
-      "selectable": false,
+      "reason": null,
+      "selectable": true,
       "source": "modrinth",
-      "status": "unsupported_fallback",
+      "status": "compatible",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.3"
+        "26.4"
       ]
     },
     {
@@ -919,7 +919,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:8825e748ddf016855b7b9c17c078e93bed6e2381799eb88ee17f90c8e71b6b1b",
+  "inputs_hash": "sha256:21dd6322a47a9f6bb4a84ef6f734bbfb7a48391596f89e8b797132f8a74c5ed1",
   "minecraft_version": "26.4",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",

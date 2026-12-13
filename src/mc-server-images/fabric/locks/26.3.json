@@ -101,10 +101,10 @@
     },
     {
       "artifact": {
-        "filename": "cloth-config-fabric-26.3.161.jar",
-        "sha512": "6c258fd152cc37d54d08e39a28bcf1e0bf663079f5c49dcd38d4065d9ec74b902de0c65f2bcea0525ed35e4a25da76b0f4c5e88255799e3abca3426d838f86d5",
-        "size": 1135028,
-        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/x10ElkQ0/cloth-config-fabric-26.3.161.jar"
+        "filename": "cloth-config-fabric-26.3.172.jar",
+        "sha512": "cc6b872837c1c9080a506293cc14dfc9144fa6bc1d0c28ad4cd8ecc88449e71353f30276f7b76078cf06f29cb4b63027c0062955f2ecefc80302f694aad421fc",
+        "size": 1135848,
+        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/vlfDgGDj/cloth-config-fabric-26.3.172.jar"
       },
       "build": null,
       "closure": [
@@ -118,7 +118,7 @@
         "file_id": null,
         "project_id": "9s6osm5g",
         "slug": "cloth-config",
-        "version_id": "x10ElkQ0"
+        "version_id": "vlfDgGDj"
       },
       "local": null,
       "metadata": {
@@ -130,7 +130,7 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Cloth Config API",
-        "version": "26.3.161+fabric"
+        "version": "26.3.172+fabric"
       },
       "reason": null,
       "selectable": true,
@@ -250,10 +250,10 @@
     },
     {
       "artifact": {
-        "filename": "fabric-api-0.169.0+26.3.jar",
-        "sha512": "de3cf06d71059aeaf57f8e24ef32ca32316ef0d97b499998797807c30d87509868dad221d752658d50f0a4940342cd4dbe11ded3aa7a04b8c9c3c2c2c86b6772",
-        "size": 1830910,
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/nhe4QKNC/fabric-api-0.169.0%2B26.3.jar"
+        "filename": "fabric-api-0.169.4+26.3.jar",
+        "sha512": "a6ac1670aedadd2abd16c50f96f9df762c4ad91755beadebac0e7f7b4fe000ddcb36b166825e10ba1b4049ec2547facc15320d03c7d8303768a7f2cf3af83f6f",
+        "size": 1831392,
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/wlxCP3za/fabric-api-0.169.4%2B26.3.jar"
       },
       "build": null,
       "closure": [
@@ -267,7 +267,7 @@
         "file_id": null,
         "project_id": "P7dR8mSH",
         "slug": "fabric-api",
-        "version_id": "nhe4QKNC"
+        "version_id": "wlxCP3za"
       },
       "local": null,
       "metadata": {
@@ -280,7 +280,7 @@
         "license": "Apache-2.0",
         "missing": [],
         "name": "Fabric API",
-        "version": "0.169.0+26.3"
+        "version": "0.169.4+26.3"
       },
       "reason": null,
       "selectable": true,
@@ -927,7 +927,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:3024bbe963ebd477914c420dc59e0bbaf4b955a796d5e0ba9de1fe5ef8169121",
+  "inputs_hash": "sha256:8082bc8321954115a3af67e3cd90a9fa8657138900a7fac20854f545c92bf430",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
