@@ -2,7 +2,7 @@
   "schema": 1,
   "server": "pumpkin",
   "image": "ghcr.io/hambn/minecraft-server-pumpkin",
-  "updated_at": "2026-12-13T05:17:39Z",
+  "updated_at": "2026-12-13T22:44:03Z",
   "window": [
     "26.4"
   ],
@@ -12,8 +12,8 @@
   "targets": {
     "26.4": {
       "state": "published",
-      "digest": "sha256:b4614620acf1edacf7ad10b2eb948fe295f8d4403f1e8797b5e737671af589fb",
-      "published_at": "2026-12-13T05:17:39Z",
+      "digest": "sha256:2bbf0ddc1306a9f88fb10271be2e73df3dbbb35103003ef1a120a324c348a229",
+      "published_at": "2026-12-13T22:44:03Z",
       "lock": "26.4.json"
     }
   }
