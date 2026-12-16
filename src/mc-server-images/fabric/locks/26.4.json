@@ -233,15 +233,16 @@
         "name": "Cristel Lib",
         "version": "fabric-26.3-3.1.13"
       },
-      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
-      "selectable": false,
+      "reason": null,
+      "selectable": true,
       "source": "modrinth",
-      "status": "unsupported_fallback",
+      "status": "compatible",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -906,20 +907,21 @@
         "name": "Towns and Towers",
         "version": "1.13.13"
       },
-      "reason": "supports Minecraft 26.3 (fabric); this image is Minecraft 26.4 (fabric 0.20.1)",
-      "selectable": false,
+      "reason": null,
+      "selectable": true,
       "source": "modrinth",
-      "status": "unsupported_fallback",
+      "status": "compatible",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:cd391de28c2a2ea96120680e0eba7901980abcac3f6ea91c0d05f6ea9729c29f",
+  "inputs_hash": "sha256:059f892d5093da0d5b562970b2da8ea3234622115cc7ad6b19cb9b3aa7ad1c0c",
   "minecraft_version": "26.4",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
