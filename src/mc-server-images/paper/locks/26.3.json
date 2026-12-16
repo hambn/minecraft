@@ -272,7 +272,8 @@
         "spigot"
       ],
       "supported_minecraft_versions": [
-        "26.3"
+        "26.3",
+        "26.4"
       ]
     },
     {
@@ -851,7 +852,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:0943ab56a8e78a28f72f2bc4d91ebfb254ca3c9c28dcf0369d67a6ac35ec9a2b",
+  "inputs_hash": "sha256:68d3adb37638ac3b303f92acd8579109a74d2392ae136fe3d9a3f379f2c9048c",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
