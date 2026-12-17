@@ -511,10 +511,10 @@
     },
     {
       "artifact": {
-        "filename": "ViaBackwards-5.13.0.jar",
-        "sha512": "d4eafb0f69c1d342dc88b56779526faf92c0873ed801b5d87f342d62eab3eecf81c4e658650a9ddd61e2854a0f8480675b1b7c7ca70d66e145fb7addb8a269d8",
-        "size": 1440114,
-        "url": "https://cdn.modrinth.com/data/NpvuJQoq/versions/LXAcsvtV/ViaBackwards-5.13.0.jar"
+        "filename": "ViaBackwards-5.13.2.jar",
+        "sha512": "6ac2e023ece0e9b2d4a5400fe2ca48a899a5049b5a446e2bdcc0b4e3b9d5f7167b47e546f5ca755e54dbb3ae1265ecf85f75350c5da915bd7ff38fde3749c33b",
+        "size": 1442227,
+        "url": "https://cdn.modrinth.com/data/NpvuJQoq/versions/dEwi3U1a/ViaBackwards-5.13.2.jar"
       },
       "build": null,
       "closure": [
@@ -534,7 +534,7 @@
         "file_id": null,
         "project_id": "NpvuJQoq",
         "slug": "viabackwards",
-        "version_id": "LXAcsvtV"
+        "version_id": "dEwi3U1a"
       },
       "local": null,
       "metadata": {
@@ -548,7 +548,7 @@
         "license": "GPL-3.0-only",
         "missing": [],
         "name": "ViaBackwards",
-        "version": "5.13.0"
+        "version": "5.13.2"
       },
       "reason": null,
       "selectable": true,
@@ -623,10 +623,10 @@
     },
     {
       "artifact": {
-        "filename": "ViaVersion-5.13.0.jar",
-        "sha512": "9d43d3664a01412a8013b227f5e2df8b0d52c13028ed527fc246ab2805a53b37afa51257dd9df92ae6a4905c6330c27cc4526bc526457f5378bb5ddbd311e636",
-        "size": 6597425,
-        "url": "https://cdn.modrinth.com/data/P1OZGk5p/versions/pUWEudRB/ViaVersion-5.13.0.jar"
+        "filename": "ViaVersion-5.13.2.jar",
+        "sha512": "0d296ca31012ebe50d35c34a218be10291d1f670c7ae2b63a5adcb817fdb2607b0a6e3a880c6c7da3ce59e6ebfae5e8fc0649a0e5a8953046ecba3a4e1da0db2",
+        "size": 6612292,
+        "url": "https://cdn.modrinth.com/data/P1OZGk5p/versions/kKCCUxhD/ViaVersion-5.13.2.jar"
       },
       "build": null,
       "closure": [
@@ -640,7 +640,7 @@
         "file_id": null,
         "project_id": "P1OZGk5p",
         "slug": "viaversion",
-        "version_id": "pUWEudRB"
+        "version_id": "kKCCUxhD"
       },
       "local": null,
       "metadata": {
@@ -654,7 +654,7 @@
         "license": "GPL-3.0-or-later",
         "missing": [],
         "name": "ViaVersion",
-        "version": "5.13.0"
+        "version": "5.13.2"
       },
       "reason": null,
       "selectable": true,
@@ -852,7 +852,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:68d3adb37638ac3b303f92acd8579109a74d2392ae136fe3d9a3f379f2c9048c",
+  "inputs_hash": "sha256:1fdf35e873a1dcc0f0be74196e742394e3ee5970acb57436a5ada985cfe82ff8",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
