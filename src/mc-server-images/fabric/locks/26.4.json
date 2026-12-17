@@ -247,10 +247,10 @@
     },
     {
       "artifact": {
-        "filename": "fabric-api-0.169.4+26.4.jar",
-        "sha512": "2fedf0a73f9cee4470fd84c3e6b39413f0a04d84d7a490ea47670747fb026d42d58fae04dd45113ce86e4f6f22fa52bf850d999af68e4260d3df8bde6ddc7dbb",
-        "size": 1839181,
-        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/7GNp109z/fabric-api-0.169.4%2B26.4.jar"
+        "filename": "fabric-api-0.169.5+26.4.1.jar",
+        "sha512": "18d5126a2fa03c64a53cb04f37f30e860a5aab08f90ab6bcae4ed15f3cf93458053cf95f7ea2ee9ea1e43395eff07c14c5b26e45fd353ae151a8e8d608ad5527",
+        "size": 1840049,
+        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/tqkeSlzt/fabric-api-0.169.5%2B26.4.1.jar"
       },
       "build": null,
       "closure": [
@@ -264,7 +264,7 @@
         "file_id": null,
         "project_id": "P7dR8mSH",
         "slug": "fabric-api",
-        "version_id": "7GNp109z"
+        "version_id": "tqkeSlzt"
       },
       "local": null,
       "metadata": {
@@ -277,7 +277,7 @@
         "license": "Apache-2.0",
         "missing": [],
         "name": "Fabric API",
-        "version": "0.169.4+26.4"
+        "version": "0.169.5+26.4.1"
       },
       "reason": null,
       "selectable": true,
@@ -287,7 +287,8 @@
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.4"
+        "26.4",
+        "26.4.1"
       ]
     },
     {
@@ -530,10 +531,10 @@
     },
     {
       "artifact": {
-        "filename": "lithium-fabric-0.27.0+mc26.4.jar",
-        "sha512": "1d0913abd81d71841010208f813e9c641a3072ee85a28f2fedc10138ac83d4a395270b624f7157431d31f73bfe2207c367ac82aa436963a62c0e69ed40ede0d6",
-        "size": 922379,
-        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar"
+        "filename": "lithium-fabric-0.27.1+mc26.4.jar",
+        "sha512": "fa48f8b2626f7186eb8764dd29e946f489e0b158696e69e1626a204b0036d1d95964f50f774ab18097ed4b71ffeafd6b9d1b1fb8ca10eaa1eec10d1ca2b2599a",
+        "size": 926695,
+        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/8yeb3Imo/lithium-fabric-0.27.1%2Bmc26.4.jar"
       },
       "build": null,
       "closure": [
@@ -547,7 +548,7 @@
         "file_id": null,
         "project_id": "gvQqBUqZ",
         "slug": "lithium",
-        "version_id": "TeGISspc"
+        "version_id": "8yeb3Imo"
       },
       "local": null,
       "metadata": {
@@ -560,7 +561,7 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Lithium",
-        "version": "mc26.4-0.27.0-fabric"
+        "version": "mc26.4-0.27.1-fabric"
       },
       "reason": null,
       "selectable": true,
@@ -570,7 +571,8 @@
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.4"
+        "26.4",
+        "26.4.1"
       ]
     },
     {
@@ -780,7 +782,8 @@
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.4"
+        "26.4",
+        "26.4.1"
       ]
     },
     {
@@ -921,7 +924,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:059f892d5093da0d5b562970b2da8ea3234622115cc7ad6b19cb9b3aa7ad1c0c",
+  "inputs_hash": "sha256:217c2cdd2d114a0c82aae52939800d7d3a210e86e6968d7a7055e6d5e3c529d0",
   "minecraft_version": "26.4",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
