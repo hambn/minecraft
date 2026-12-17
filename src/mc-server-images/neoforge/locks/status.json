@@ -2,18 +2,23 @@
   "schema": 1,
   "server": "neoforge",
   "image": "ghcr.io/hambn/minecraft-server-neoforge",
-  "updated_at": "2026-12-16T08:42:09Z",
+  "updated_at": "2026-12-17T22:13:09Z",
   "window": [
     "26.3",
     "26.2",
     "26.1.2"
   ],
   "upcoming": [
+    "26.4.1",
     "26.4"
   ],
   "latest": "26.3",
   "latest_outside_window": false,
   "targets": {
+    "26.4.1": {
+      "state": "pending",
+      "reason": "No stable NeoForge build for Minecraft 26.4.1 yet"
+    },
     "26.4": {
       "state": "pending",
       "reason": "No stable NeoForge build for Minecraft 26.4 yet"
