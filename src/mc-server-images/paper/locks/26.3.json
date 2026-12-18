@@ -618,7 +618,8 @@
         "26.1.2",
         "26.2",
         "26.3",
-        "26.4"
+        "26.4",
+        "26.4.1"
       ]
     },
     {
@@ -852,7 +853,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:1fdf35e873a1dcc0f0be74196e742394e3ee5970acb57436a5ada985cfe82ff8",
+  "inputs_hash": "sha256:96629ee57d41255f2af6f1342b1d2cb0b5b6f83962303114fc0205181b493e9c",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
