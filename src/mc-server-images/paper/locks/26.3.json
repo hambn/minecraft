@@ -849,12 +849,13 @@
       ],
       "supported_minecraft_versions": [
         "26.3",
-        "26.4"
+        "26.4",
+        "26.4.1"
       ]
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:d364614dae21952df61198e84566ddfab14164fc80177ef810ece478a06979f2",
+  "inputs_hash": "sha256:c94086ceb60983db368bcc0e5e6c8b1e2d2f4502c4c368afc500d83ba7b6c2ce",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
