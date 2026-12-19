@@ -2,7 +2,7 @@
   "schema": 1,
   "server": "paper",
   "image": "ghcr.io/hambn/minecraft-server-paper",
-  "updated_at": "2026-12-18T22:18:18Z",
+  "updated_at": "2026-12-19T05:33:50Z",
   "window": [
     "26.3",
     "26.2",
@@ -25,20 +25,20 @@
     },
     "26.3": {
       "state": "published",
-      "digest": "sha256:823c88449984c89b6afbad50f69ef8bc43d50b43fc06a3cb9accefdeb9e1cace",
-      "published_at": "2026-12-18T22:18:18Z",
+      "digest": "sha256:750684c96092b06d5c601ed6327ed04f31afb79d9171a542da2026587faaeedc",
+      "published_at": "2026-12-19T05:33:50Z",
       "lock": "26.3.json"
     },
     "26.2": {
       "state": "published",
-      "digest": "sha256:a646b532272e6f4f95c808b38ee94522439d5bd570b28c2e3305cfc2eb255b03",
-      "published_at": "2026-12-18T22:18:18Z",
+      "digest": "sha256:3d5354a89dcbcf35e4d3b72e82a3d6d0ea35b61aa4420ea9af6f677302a6481a",
+      "published_at": "2026-12-19T05:33:50Z",
       "lock": "26.2.json"
     },
     "26.1.2": {
       "state": "published",
-      "digest": "sha256:476227ec944ba0b08366a8a1da00177695bff378edd0d651ed18fbba211be51e",
-      "published_at": "2026-12-18T22:18:18Z",
+      "digest": "sha256:b21f175a10bddcc1adc74bf132e7456c1cffa0fcf1265891983b15bcf2b7721b",
+      "published_at": "2026-12-19T05:33:50Z",
       "lock": "26.1.2.json"
     }
   }

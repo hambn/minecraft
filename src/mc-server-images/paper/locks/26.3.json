@@ -2,10 +2,10 @@
   "entries": [
     {
       "artifact": {
-        "filename": "Chunky-Paper-1.5.120.jar",
-        "sha512": "27437952d829682fd8b066244ce1de236f13ebc7d6bdb8ae766bcc7b9bb440dd661c6a00971b080531066d61b03fc921011a5b32e5dcf517ae95911b09ee4182",
+        "filename": "Chunky-Paper-1.5.123.jar",
+        "sha512": "d2ee350960d494c1f58e4469aae2fef9cb5ee8f4649440ad1bff7e39c06666d6e246a5f06726264314fb07d5afdcf84de46a2d9809974a54403fba29be4a8fdc",
         "size": 405400,
-        "url": "https://cdn.modrinth.com/data/fALzjamp/versions/IGu4woND/Chunky-Paper-1.5.120.jar"
+        "url": "https://cdn.modrinth.com/data/fALzjamp/versions/OHR5NWjD/Chunky-Paper-1.5.123.jar"
       },
       "build": null,
       "closure": [
@@ -19,7 +19,7 @@
         "file_id": null,
         "project_id": "fALzjamp",
         "slug": "chunky",
-        "version_id": "IGu4woND"
+        "version_id": "OHR5NWjD"
       },
       "local": null,
       "metadata": {
@@ -31,7 +31,7 @@
         "license": "GPL-3.0-only",
         "missing": [],
         "name": "Chunky",
-        "version": "1.5.120"
+        "version": "1.5.123"
       },
       "reason": null,
       "selectable": true,
@@ -46,7 +46,8 @@
         "26.1.2",
         "26.2",
         "26.3",
-        "26.4"
+        "26.4",
+        "26.4.1"
       ]
     },
     {
@@ -853,7 +854,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:96629ee57d41255f2af6f1342b1d2cb0b5b6f83962303114fc0205181b493e9c",
+  "inputs_hash": "sha256:d364614dae21952df61198e84566ddfab14164fc80177ef810ece478a06979f2",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
