@@ -2,7 +2,7 @@
   "schema": 1,
   "server": "fabric",
   "image": "ghcr.io/hambn/minecraft-server-fabric",
-  "updated_at": "2026-12-20T12:02:45Z",
+  "updated_at": "2026-12-20T17:15:00Z",
   "window": [
     "26.4.1",
     "26.4",
@@ -14,8 +14,8 @@
   "targets": {
     "26.4.1": {
       "state": "published",
-      "digest": "sha256:784a3fb9bae10cedac57fb1acb6ecc97259103580564ec8cef552e85a97a163b",
-      "published_at": "2026-12-20T12:02:45Z",
+      "digest": "sha256:abfab1595879eb3bc7d7f27ebbda5cb4ee48eb594689f61bc8c9fdbbc22166f6",
+      "published_at": "2026-12-20T17:15:00Z",
       "lock": "26.4.1.json"
     },
     "26.4": {
