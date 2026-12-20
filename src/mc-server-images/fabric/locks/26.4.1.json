@@ -98,10 +98,10 @@
     },
     {
       "artifact": {
-        "filename": "cloth-config-26.1.170.jar",
-        "sha512": "78b51350a9a34a24f560587549a9ac63ce07b616f86cbfb80c27e68ae454cf8fc267dd6149142988fb321592ba2751d49915583cfdae7dffd4be16a0b54e1000",
-        "size": 1136217,
-        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/otcy0WYn/cloth-config-26.1.170.jar"
+        "filename": "cloth-config-fabric-26.4.173.jar",
+        "sha512": "8531e02454f7385ed74e94045ec4e67752d229d28e6486c0b4a51b37a2acb61394427fef2613772212f0fbdb8b10d5822fc96d8c7d7ca72cffee3f9f46a6c4a1",
+        "size": 1134145,
+        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/FFM7lJli/cloth-config-fabric-26.4.173.jar"
       },
       "build": null,
       "closure": [
@@ -115,7 +115,7 @@
         "file_id": null,
         "project_id": "9s6osm5g",
         "slug": "cloth-config",
-        "version_id": "otcy0WYn"
+        "version_id": "FFM7lJli"
       },
       "local": null,
       "metadata": {
@@ -127,19 +127,18 @@
         "license": "LGPL-3.0-only",
         "missing": [],
         "name": "Cloth Config API",
-        "version": "26.1.170+fabric"
+        "version": "26.4.173+fabric"
       },
-      "reason": "supports Minecraft 26.1, 26.1.1, 26.1.2 (fabric); this image is Minecraft 26.4.1 (fabric 0.20.1)",
-      "selectable": false,
+      "reason": null,
+      "selectable": true,
       "source": "modrinth",
-      "status": "unsupported_fallback",
+      "status": "compatible",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.1",
-        "26.1.1",
-        "26.1.2"
+        "26.4",
+        "26.4.1"
       ]
     },
     {
@@ -929,7 +928,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:a005988bc1cfc10d1b87efdffeb0e202bd7c934c0f1ebe45e04e9c18c1bf2f9d",
+  "inputs_hash": "sha256:d67b0d3d28f47bdbc397885c0ed8c4d6181441c771fdff46e082a569e5c7be5d",
   "minecraft_version": "26.4.1",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
