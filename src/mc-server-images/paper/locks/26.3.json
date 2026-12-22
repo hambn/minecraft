@@ -132,10 +132,10 @@
     },
     {
       "artifact": {
-        "filename": "EssentialsX-2.22.0.jar",
-        "sha512": "472ecf71924801723643ca6e1f9931297de5aa0874a544f8a719e2e2f7c81af81ef7bcbd38b6e43f0260a9dae6abe42c97907e70e2430e326ff8cff12ebd61cf",
-        "size": 4861125,
-        "url": "https://cdn.modrinth.com/data/hXiIvTyT/versions/nY6VN1XH/EssentialsX-2.22.0.jar"
+        "filename": "EssentialsX-2.22.1.jar",
+        "sha512": "fcba6507224594fe50113675878ec0fcbf22eb9bc9d2aac4187fab29c87fae67774df34a6963152a83fc166e48927ea3fce117a7980992b355d31a0ef636d829",
+        "size": 4825842,
+        "url": "https://cdn.modrinth.com/data/hXiIvTyT/versions/B0EYVC8h/EssentialsX-2.22.1.jar"
       },
       "build": null,
       "closure": [
@@ -149,7 +149,7 @@
         "file_id": null,
         "project_id": "hXiIvTyT",
         "slug": "essentialsx",
-        "version_id": "nY6VN1XH"
+        "version_id": "B0EYVC8h"
       },
       "local": null,
       "metadata": {
@@ -163,12 +163,12 @@
         "license": "GPL-3.0-only",
         "missing": [],
         "name": "EssentialsX",
-        "version": "2.22.0"
+        "version": "2.22.1"
       },
-      "reason": "supports Minecraft 1.8.8, 1.8.9, 1.9.4, 1.10.2, 1.11.2, 1.12.2, 1.13.2, 1.14.4, 1.15.2, 1.16.5, 1.17.1, 1.18.2, 1.19.4, 1.20.6, 1.21.11, 26.1.2 (bukkit, paper, spigot); this image is Minecraft 26.3 (paper 277)",
-      "selectable": false,
+      "reason": null,
+      "selectable": true,
       "source": "modrinth",
-      "status": "unsupported_fallback",
+      "status": "compatible",
       "supported_loaders": [
         "bukkit",
         "paper",
@@ -176,7 +176,6 @@
       ],
       "supported_minecraft_versions": [
         "1.8.8",
-        "1.8.9",
         "1.9.4",
         "1.10.2",
         "1.11.2",
@@ -190,7 +189,10 @@
         "1.19.4",
         "1.20.6",
         "1.21.11",
-        "26.1.2"
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4.1"
       ]
     },
     {
@@ -855,7 +857,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:c94086ceb60983db368bcc0e5e6c8b1e2d2f4502c4c368afc500d83ba7b6c2ce",
+  "inputs_hash": "sha256:2cdecbd7949786716e387fdf8f09f0f64ae57f53edea42bf87044df6e1a92e23",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
