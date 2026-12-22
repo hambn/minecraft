@@ -929,7 +929,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:08643e9033b48e76efd42315c6447890476101a58de5d69b98a72523cabc390d",
+  "inputs_hash": "sha256:46ab87cc50473ec19c1aef226865d72299e1d0fd73fc63b3fd9ffd3975ae68d5",
   "minecraft_version": "26.4",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
@@ -942,15 +942,15 @@
     "details": {
       "downloads": {
         "installer": {
-          "sha1": "74685b5a0178c4dabd4be741a276d35c59b5ec96",
-          "url": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.2/fabric-installer-1.1.2.jar"
+          "sha1": "d6adb19954510f99893a555ee4bfd0ac3c505dc4",
+          "url": "https://maven.fabricmc.net/net/fabricmc/fabric-installer/2.0.1/fabric-installer-2.0.1.jar"
         },
         "server": {
           "sha1": "61082a6d523bb729ae1e775a0c3c74bdee576c27",
           "url": "https://piston-data.mojang.com/v1/objects/61082a6d523bb729ae1e775a0c3c74bdee576c27/server.jar"
         }
       },
-      "installer_version": "1.1.2"
+      "installer_version": "2.0.1"
     },
     "loader_version": "0.20.1",
     "reason": null,
