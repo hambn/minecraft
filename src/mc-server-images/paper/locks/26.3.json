@@ -857,7 +857,7 @@
     }
   ],
   "image": "minecraft-server-paper",
-  "inputs_hash": "sha256:2cdecbd7949786716e387fdf8f09f0f64ae57f53edea42bf87044df6e1a92e23",
+  "inputs_hash": "sha256:5b6873216cde99d1758744facee5d97860467b850032593065e872f4c8ff5ae6",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
@@ -868,16 +868,16 @@
   "server": "paper",
   "server_build": {
     "details": {
-      "build": 277,
+      "build": 278,
       "channel": "STABLE",
       "downloads": {
         "paper": {
-          "sha256": "7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425",
-          "url": "https://fill-data.papermc.io/v1/objects/7b1ede07ecd07adea3b6fa1f6438a4e05c9ad7884306f9f91529e702be66c425/paper-26.3-277.jar"
+          "sha256": "4f241ca112ac83c862ef6ccb06fa9b6f89a2e65a3ca20d0d3e0ab90815683a80",
+          "url": "https://fill-data.papermc.io/v1/objects/4f241ca112ac83c862ef6ccb06fa9b6f89a2e65a3ca20d0d3e0ab90815683a80/paper-26.3-278.jar"
         }
       }
     },
-    "loader_version": "277",
+    "loader_version": "278",
     "reason": null,
     "status": "available"
   }

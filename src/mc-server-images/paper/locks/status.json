@@ -2,7 +2,7 @@
   "schema": 1,
   "server": "paper",
   "image": "ghcr.io/hambn/minecraft-server-paper",
-  "updated_at": "2026-12-22T00:56:48Z",
+  "updated_at": "2026-12-23T23:23:27Z",
   "window": [
     "26.3",
     "26.2",
@@ -25,8 +25,8 @@
     },
     "26.3": {
       "state": "published",
-      "digest": "sha256:e02bcd39c05684bf4b4cc976947b54579f7563be9ff2b551e7f76df587cc6652",
-      "published_at": "2026-12-22T00:56:48Z",
+      "digest": "sha256:a914349c2c1850cc45414057b847dc67243591638e3e85bcde5b9955c0fee16d",
+      "published_at": "2026-12-23T23:23:27Z",
       "lock": "26.3.json"
     },
     "26.2": {
