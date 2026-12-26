@@ -1,7 +1,7 @@
 {
   "entries": [],
   "image": "minecraft-server-pumpkin",
-  "inputs_hash": "sha256:c9d95be2556d46e36fcd22d0fb6202db741b9ef9ac243cb2fcc6455ce2161d10",
+  "inputs_hash": "sha256:80025aeae5eb4851842e90406ffe1d3a2eaa45dccd6bfddacc020fa2823cd25c",
   "minecraft_version": "26.4.1",
   "runtime": {
     "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
@@ -15,12 +15,12 @@
       "builder_image": "rust:1.97-trixie@sha256:b1b3c9c0d921d7fa0a6d1f9ec7e4eab87f8c8ec97644c3d791450f131dec813f",
       "downloads": {},
       "source": {
-        "commit": "87cc42ad5031651bcb2775b4c181e25f38b39b27",
+        "commit": "42d29bf371804b0165c5bae27a08619187546846",
         "repo": "https://github.com/Pumpkin-MC/Pumpkin"
       },
       "supported_minecraft": "26.4.1"
     },
-    "loader_version": "87cc42ad5031651bcb2775b4c181e25f38b39b27",
+    "loader_version": "42d29bf371804b0165c5bae27a08619187546846",
     "reason": null,
     "status": "available"
   }
