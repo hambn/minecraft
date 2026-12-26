@@ -735,15 +735,16 @@
         "name": "Monsters in the Closet Reborn",
         "version": "1.0.3"
       },
-      "reason": "supports Minecraft 26.4 (fabric); this image is Minecraft 26.4.1 (fabric 0.20.1)",
-      "selectable": false,
+      "reason": null,
+      "selectable": true,
       "source": "modrinth",
-      "status": "unsupported_fallback",
+      "status": "compatible",
       "supported_loaders": [
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.4"
+        "26.4",
+        "26.4.1"
       ]
     },
     {
@@ -929,7 +930,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:c86a9e74f70f5ad15308da030d9abf60edb128e2d10dac358cfcfb4c4066f70b",
+  "inputs_hash": "sha256:8ce23058309f55b4b0e12ab88a375bae63a2a7b246a9ac5787577a80962207d2",
   "minecraft_version": "26.4.1",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",

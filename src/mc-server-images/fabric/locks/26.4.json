@@ -743,7 +743,8 @@
         "fabric"
       ],
       "supported_minecraft_versions": [
-        "26.4"
+        "26.4",
+        "26.4.1"
       ]
     },
     {
@@ -930,7 +931,7 @@
     }
   ],
   "image": "minecraft-server-fabric",
-  "inputs_hash": "sha256:537a39be1ccfd74c90f3c28f0ac1059e2abb81171c57068334206c6db924f07c",
+  "inputs_hash": "sha256:de4f058d8095c69e2f822daaa9c46dd7b9aa5a336fc50d5ba7e4f2588b1f1a96",
   "minecraft_version": "26.4",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
