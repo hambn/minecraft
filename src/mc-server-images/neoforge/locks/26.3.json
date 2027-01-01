@@ -702,7 +702,7 @@
         "name": "Simple Backups",
         "version": "1.20.1-3.1.19"
       },
-      "reason": "supports Minecraft 1.20.1 (neoforge); this image is Minecraft 26.3 (neoforge 26.3.0.119)",
+      "reason": "supports Minecraft 1.20.1 (neoforge); this image is Minecraft 26.3 (neoforge 26.3.0.122)",
       "selectable": false,
       "source": "modrinth",
       "status": "unsupported_fallback",
@@ -924,7 +924,7 @@
     }
   ],
   "image": "minecraft-server-neoforge",
-  "inputs_hash": "sha256:bfe5366877d2073ec5e87b3801f0b9205d6a0edcc86e4b9bb38bdabfe8c133cc",
+  "inputs_hash": "sha256:4b9a7496f528f8be34e33b07269fee690e41a16535ee21886ce385a7e6cc21db",
   "minecraft_version": "26.3",
   "runtime": {
     "base_digest": "sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a",
@@ -937,12 +937,12 @@
     "details": {
       "downloads": {
         "installer": {
-          "sha1": "088eb0a44f7644ad86fd65a35f30e1c9ad27723d",
-          "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.119/neoforge-26.3.0.119-installer.jar"
+          "sha1": "6351d8eaac931c7c0ae2c2250bfbeb9ca59d6a6b",
+          "url": "https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.122/neoforge-26.3.0.122-installer.jar"
         }
       }
     },
-    "loader_version": "26.3.0.119",
+    "loader_version": "26.3.0.122",
     "reason": null,
     "status": "available"
   }
